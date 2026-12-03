@@ -1,0 +1,3 @@
+# Prober test suite at git f2d7c6aa197791789de85d4a07eaf81c926fa0c1, 2026-09-21T18:33:12Z: local 4-node fake cluster with real Ed25519 signatures;
+# healthy cluster -> BFT_F1_ESTABLISHED, each injected fault -> NOT_ESTABLISHED
+11 passed in 68.39s (0:01:08) :: suite: cluster probe

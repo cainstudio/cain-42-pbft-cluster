@@ -1,0 +1,96 @@
+{
+ "bundle_id": "cain42-byzantine-cluster-2026-09-21",
+ "bundle_root": "93c8a5f8fe0b3d5ae91e53581162bbf7e6603b52a777bd503c41fd9e9d8812e8",
+ "claims": {
+  "consensus-test-run.txt:failed": 0,
+  "consensus-test-run.txt:passed": 120,
+  "distinct_remote_node_hosts": 3,
+  "probe-test-run.txt:failed": 0,
+  "probe-test-run.txt:passed": 11,
+  "site_derived": {
+   "cainstudio.online": {
+    "N": 4,
+    "byzantine_quorum_2f_plus_1": 3,
+    "distinct_signing_keys": 1,
+    "f": 1,
+    "verified_signed_proofs": 1
+   },
+   "clawx.click": {
+    "N": 4,
+    "byzantine_quorum_2f_plus_1": 3,
+    "distinct_signing_keys": 1,
+    "f": 1,
+    "verified_signed_proofs": 1
+   },
+   "mcpgate.online": {
+    "N": 4,
+    "byzantine_quorum_2f_plus_1": 3,
+    "distinct_signing_keys": 1,
+    "f": 1,
+    "verified_signed_proofs": 1
+   }
+  },
+  "site_verdicts": {
+   "cainstudio.online": "NOT_ESTABLISHED",
+   "clawx.click": "NOT_ESTABLISHED",
+   "mcpgate.online": "NOT_ESTABLISHED"
+  }
+ },
+ "files": [
+  {
+   "bytes": 3966,
+   "path": "FINDINGS.txt",
+   "sha256": "4a990ed1bc81097f4efb9c9d7b9bd81acc2f50e8446cbb6b375bc4ae9dee9b65"
+  },
+  {
+   "bytes": 1206,
+   "path": "REPRODUCE.txt",
+   "sha256": "b09aa89aa5a6a9e9ed45508e574ce8c9bd678507b75008e4022777d3089cbfbb"
+  },
+  {
+   "bytes": 9243,
+   "path": "cluster_probe.py.txt",
+   "sha256": "f6479de86ca28e4cd8c6a7217ed80870e2889c030097bcc4af45f63bd161a33c"
+  },
+  {
+   "bytes": 755,
+   "path": "consensus-test-run.txt",
+   "sha256": "d5b7018e9622ca9da73bf40e5c667f9bd3ec975785f139447ba2c334244a0619"
+  },
+  {
+   "bytes": 3469,
+   "path": "probe-cainstudio.online.json",
+   "sha256": "8b76a1512a69260451cb1ad695f8b2c8423e36f622ad78c98f895069a66f3e73"
+  },
+  {
+   "bytes": 3451,
+   "path": "probe-clawx.click.json",
+   "sha256": "d06596ebe77dbf2752742475ee29978ce2352670a2b3e8cf87aceb6ffc190989"
+  },
+  {
+   "bytes": 3460,
+   "path": "probe-mcpgate.online.json",
+   "sha256": "566e170ef6c2e68e26b52c85ec0725114e8a681b667f3fc2372ad1744d1e44f8"
+  },
+  {
+   "bytes": 281,
+   "path": "probe-test-run.txt",
+   "sha256": "c007b15407e8bd2283fe1bcfc5c0fd0fb40df5bcf0d968ff32813299a701ded8"
+  },
+  {
+   "bytes": 4089,
+   "path": "verify_cluster_bundle.py.txt",
+   "sha256": "803d8c5e2ed6d2695a9cd9a3a8905f2d9c94de8713deb5fc7dd555fa50908ed7"
+  }
+ ],
+ "generated_utc": "2026-09-21T18:33:12Z",
+ "git_head": "f2d7c6aa197791789de85d4a07eaf81c926fa0c1",
+ "signature": "nrsqNSGmDbjGp84G8V964R4IZDjvLlHZo1bRM05tp5L5ARrXugaE89zXlmUme0Y1EINtEES1sc86LUUgQr6+DQ==",
+ "signer_public_key": "AcV8H9e6SmvwAGvCB22GpsCQNGJd4cZukDuokw/0SUg=",
+ "sites": {
+  "cainstudio.online": "https://cainstudio.online",
+  "clawx.click": "https://clawx.click",
+  "mcpgate.online": "https://mcpgate.online"
+ },
+ "status": "PRE-PRODUCTION"
+}

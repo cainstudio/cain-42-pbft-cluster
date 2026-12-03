@@ -1,0 +1,33 @@
+{
+ "schema": "cain42.cluster.equivocation-proof.v1",
+ "event_type": "EQUIVOCATION_PROOF",
+ "node_id": "cain-mr2-node-4",
+ "phase": "PRE_PREPARE",
+ "view": 3439,
+ "sequence": 1874688,
+ "detected_by": "cain-mr2-node-1",
+ "verified_by": "cain-mr2-node-2",
+ "verified_at": "2026-11-15T16:57:24Z",
+ "message_A": {
+  "msg_type": "PRE_PREPARE",
+  "sender_id": "cain-mr2-node-4",
+  "view": 3439,
+  "sequence": 1874688,
+  "request_digest": "cc1682daa46685729a25befe4f128e9629f934bfff217798a7143a66b65b0eed",
+  "snapshot_hash": "286a3b6bfcebfbb1ea301f8eeecb79ce8be22966e09f865a547d83cdc1c48560",
+  "signature_b64": "otzLwdOKuUoS3qzvL4fxuBYhqu2GEDh0Ja5lFQuJQtbYcWshJC3MSAkQuQoLWwSiKzTqX+fRN5ESkU0DPSZLBQ==",
+  "public_key_b64": "SqIx0XEixGU8RzpKPmVxA9P6k4udhRFeMx4CPTedc+o="
+ },
+ "message_B": {
+  "msg_type": "PRE_PREPARE",
+  "sender_id": "cain-mr2-node-4",
+  "view": 3439,
+  "sequence": 1874688,
+  "request_digest": "63bb2ccd8c017d083ea8e85eefb6a92e40d61c89ec7ff7211d4c46549dd8ed19",
+  "snapshot_hash": "2b81a2df9c9928a566fecc5162e7e9e558b5b04327c40d5efd14ead6e0a9f528",
+  "signature_b64": "KnjVZtNuvooquJcnNYN9vXFmgJEqhTU3mbFMoFo/Wd3YRbxjlznqN2YaZFfxcDzcYM1TItb52Q/5eTZ2SgzBCQ==",
+  "public_key_b64": "SqIx0XEixGU8RzpKPmVxA9P6k4udhRFeMx4CPTedc+o="
+ },
+ "conclusion": "Same signer, view and sequence; two different request digests and snapshots. Valid equivocation proof. Node-4 was quarantined by the cluster; it was NOT unquarantined.",
+ "evidence_origin": "Old cluster cain-mr-02 pbft_byzantine_evidence table; preserved in /root/node2-divergent-2026-11-15.tar.gz and the 2026-11-15 incident report."
+}

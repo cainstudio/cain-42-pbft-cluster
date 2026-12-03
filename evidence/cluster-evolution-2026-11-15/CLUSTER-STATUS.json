@@ -1,0 +1,46 @@
+{
+ "at": "2026-11-15T17:46:18Z",
+ "cluster_id": "cain-mr-03",
+ "nodes": [
+  {
+   "node_id": "cain-mr3-node-1",
+   "cluster_id": "cain-mr-03",
+   "health_state": "HEALTHY",
+   "commit_index": 224,
+   "application_state_hash": "614bda3e8430c743fdb6b17b96992660112d4505cfa62f27ad37dc039397347f",
+   "quarantined_nodes": [],
+   "view": 0,
+   "epoch": null
+  },
+  {
+   "node_id": "cain-mr3-node-2",
+   "cluster_id": "cain-mr-03",
+   "health_state": "HEALTHY",
+   "commit_index": 224,
+   "application_state_hash": "614bda3e8430c743fdb6b17b96992660112d4505cfa62f27ad37dc039397347f",
+   "quarantined_nodes": [],
+   "view": 0,
+   "epoch": null
+  },
+  {
+   "node_id": "cain-mr3-node-3",
+   "cluster_id": "cain-mr-03",
+   "health_state": "HEALTHY",
+   "commit_index": 224,
+   "application_state_hash": "614bda3e8430c743fdb6b17b96992660112d4505cfa62f27ad37dc039397347f",
+   "quarantined_nodes": [],
+   "view": 0,
+   "epoch": null
+  },
+  {
+   "node_id": "cain-mr3-node-4",
+   "cluster_id": "cain-mr-03",
+   "health_state": "HEALTHY",
+   "commit_index": 224,
+   "application_state_hash": "614bda3e8430c743fdb6b17b96992660112d4505cfa62f27ad37dc039397347f",
+   "quarantined_nodes": [],
+   "view": 0,
+   "epoch": null
+  }
+ ]
+}

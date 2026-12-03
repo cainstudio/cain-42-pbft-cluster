@@ -1,0 +1,11 @@
+CAIN-42 soak on the live multi-region cluster cain-mr-03: soak-multiregion-48h-2026-11-26
+
+Planned: 48.0 h. Every 1200 s a random replica is killed on its own host for 60 s.
+Hourly checkpoints are hash-chained and signed with the CAIN-42 evidence-root key.
+
+Verify (Python 3.8+, pip install cryptography, no CAIN code):
+  BASE=https://clawx.click/evidence/soak-multiregion-48h-2026-11-26/
+  curl -so verify_soak.py "$BASE/verify_soak.py.txt"; curl -so verify_pbft_qc_bundle.py "$BASE/verify_pbft_qc_bundle.py.txt"
+  python3 verify_soak.py "$BASE"
+
+Not claimed: independent operators or providers; third-party review; results beyond the elapsed hours shown.

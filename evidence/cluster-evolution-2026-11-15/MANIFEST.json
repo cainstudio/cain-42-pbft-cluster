@@ -1,0 +1,101 @@
+{
+ "schema": "cain42.cluster.evidence.manifest.v1",
+ "generated_at": "2026-11-15",
+ "files": [
+  {
+   "path": "CHANGES.md",
+   "bytes": 1949,
+   "sha256": "e17b86aad2610c99bb194b37ed1959f6a072127f70a4fe26c003d450db6cb456"
+  },
+  {
+   "path": "CLUSTER-STATUS.json",
+   "bytes": 1209,
+   "sha256": "1995be679b1879cd3005b132c8fad4b337317f944f16cb4c00048a77bf994303"
+  },
+  {
+   "path": "EQUIVOCATION-PROOF.json",
+   "bytes": 1595,
+   "sha256": "5797847802b4e7238b84eccde48843bee50e673b2de424db26667024e992d4a5"
+  },
+  {
+   "path": "INCIDENT.md",
+   "bytes": 7886,
+   "sha256": "fa82df3677b439b68b101b4a4a42f06ec6309379d7b29f11776816b167387146"
+  },
+  {
+   "path": "LEGACY-24H-PASS.txt",
+   "bytes": 2403,
+   "sha256": "b062b3d061a7911f4df6eca3489cad7964d82d9b4a47e6b6b377b7e2f4b431a1"
+  },
+  {
+   "path": "README.md",
+   "bytes": 4181,
+   "sha256": "e436de38da570b1ac1d62f99cf54bcd7dfb187e6be34a89758c3c66c72e1c819"
+  },
+  {
+   "path": "SNAPSHOT-MANIFEST.json",
+   "bytes": 6232,
+   "sha256": "b2ab7c30054e6ce711e069e7c1b7aa50307a508d4aec9a856ab638558406c49e"
+  },
+  {
+   "path": "SOAK-CHECKPOINT-0-VERDICT.txt",
+   "bytes": 417,
+   "sha256": "9632cd7a8def27af6652a44d4b5b7aa16ff76ad8ef1794bd16ef4db75879f913"
+  },
+  {
+   "path": "SOAK-STATUS.json",
+   "bytes": 311019,
+   "sha256": "b1d8ab882db97c826b6931d493a121c1e5149d0a5eccb9d0b8353b274430d3ff"
+  },
+  {
+   "path": "TEST-RESULTS.txt",
+   "bytes": 927,
+   "sha256": "e4af83357fea0de2ad7f7aac46ce08061b5f3c5a223392ea4abd38f12b4c0181"
+  },
+  {
+   "path": "VERIFY.md",
+   "bytes": 1843,
+   "sha256": "7dbfd54cefad0a92456257cc478ac94d5daf442a55a68ba952712728a3e66b34"
+  },
+  {
+   "path": "soak-checkpoint-0/REPRODUCE.txt",
+   "bytes": 669,
+   "sha256": "3dfd1a0beeead783c9ab672371d0f8c1849ed36b10d7b01a65ef293f02bbb0ed"
+  },
+  {
+   "path": "soak-checkpoint-0/checkpoint-0000.json",
+   "bytes": 303123,
+   "sha256": "092a279f367c551ae9e148dd94a1ffbab0c4ab287ed083f121c74313978c7f4d"
+  },
+  {
+   "path": "soak-checkpoint-0/heartbeat.json",
+   "bytes": 554,
+   "sha256": "d6120d989e97f3cfe20d534019f8c446393fcad109444e6ba0e645e5832b289f"
+  },
+  {
+   "path": "soak-checkpoint-0/index.json",
+   "bytes": 405,
+   "sha256": "e911fbed78bc38bd8edb951fd788df3559eae7f153466b546c20148304a09aba"
+  },
+  {
+   "path": "soak-checkpoint-0/latest.json",
+   "bytes": 303123,
+   "sha256": "092a279f367c551ae9e148dd94a1ffbab0c4ab287ed083f121c74313978c7f4d"
+  },
+  {
+   "path": "soak-checkpoint-0/membership.json",
+   "bytes": 815,
+   "sha256": "d0876bb47ccd6f45b4daf76dff3f734abf69809f92d389608002b5ca63e4056c"
+  },
+  {
+   "path": "soak-checkpoint-0/verify_pbft_qc_bundle.py.txt",
+   "bytes": 21559,
+   "sha256": "1d90370f3ab7270d95b4c104f2dda318ea9b21fe062c99da9b58d78da9234132"
+  },
+  {
+   "path": "soak-checkpoint-0/verify_soak.py.txt",
+   "bytes": 8568,
+   "sha256": "8d9f0a48faf4fea54c38c3795d8b76103cf3dfb3bc92ffe0709a5c9825c7141d"
+  }
+ ]
+}

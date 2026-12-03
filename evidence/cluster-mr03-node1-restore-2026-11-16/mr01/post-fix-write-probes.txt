@@ -1,0 +1,3 @@
+{'status': 'COMMITTED', 'decision': 'ALLOW', 'quorum_certificate_status': 'VALID', 'quorum_certificate_accepted_signers': 4, 'sequence': 143276, 'view': 1532}
+{'status': 'COMMITTED', 'decision': 'ALLOW', 'quorum_certificate_status': 'VALID', 'quorum_certificate_accepted_signers': 4, 'sequence': 143277, 'view': 1532}
+{'status': 'COMMITTED', 'decision': 'ALLOW', 'quorum_certificate_status': 'VALID', 'quorum_certificate_accepted_signers': 4, 'sequence': 143278, 'view': 1532}

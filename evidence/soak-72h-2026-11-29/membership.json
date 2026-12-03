@@ -1,0 +1,33 @@
+{
+ "configuration_hash": "653f04f0dad8a3ed241a74c9c1c03b3c2d1f0db8050d7951e9d283ae64898fc3",
+ "membership": {
+  "cluster_id": "cain42-soak72-a80878f",
+  "domain": "CAIN42/PBFT/MEMBERSHIP/v1",
+  "epoch": 1,
+  "f": 1,
+  "fast_path": "vote_history/v1",
+  "members": [
+   {
+    "node_id": "soak72-node-1",
+    "public_key_b64": "RYg5RwMy4+txna9Cl0znEFU3yFbrwrckLAkGl251MsY="
+   },
+   {
+    "node_id": "soak72-node-2",
+    "public_key_b64": "YsRPUMb9hL6YFcQdbxcB8523O9Q+4c4QWgPR8spff0k="
+   },
+   {
+    "node_id": "soak72-node-3",
+    "public_key_b64": "QjG7P6uaV9fI63aolvF0hI6lcoZuG0zGoFI2Sc0t6RQ="
+   },
+   {
+    "node_id": "soak72-node-4",
+    "public_key_b64": "6MVJu3t92ieFbaP1eLyMdkuiogiAt4KE/MUrLFkkgkE="
+   }
+  ],
+  "n": 4,
+  "protocol": "PBFT/Castro-Liskov-1999+CAIN-Hardened",
+  "quorum": 3,
+  "view_change_join": 2,
+  "watermark_window": 100
+ }
+}

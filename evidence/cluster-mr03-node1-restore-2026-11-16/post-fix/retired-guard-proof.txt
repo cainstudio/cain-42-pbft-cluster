@@ -1,0 +1,16 @@
+Retired-container guard proof, 2026-11-16T11:54:53Z
+Loaded deploy/scripts/cain_sentinel_guardian.py from the working tree.
+
+class: CainSentinelGuardian
+RETIRED_CONTAINERS: ['cain-mr2-node-1', 'cain-mr2-node-2', 'cain-mr2-node-3', 'cain-mr2-node-4']
+2026-11-16 11:54:53,513 [WARNING] [CAIN-SENTINEL] Refusing to start retired container cain-mr2-node-1 (unit-proof); retire, do not revive
+heal_docker_container('cain-mr2-node-1') -> False  (expected False: refused, nothing started)
+2026-11-16 11:54:53,514 [WARNING] [CAIN-SENTINEL] Refusing to start retired container cain-mr2-node-2 (unit-proof); retire, do not revive
+heal_docker_container('cain-mr2-node-2') -> False  (expected False: refused, nothing started)
+2026-11-16 11:54:53,514 [WARNING] [CAIN-SENTINEL] Refusing to start retired container cain-mr2-node-3 (unit-proof); retire, do not revive
+heal_docker_container('cain-mr2-node-3') -> False  (expected False: refused, nothing started)
+2026-11-16 11:54:53,514 [WARNING] [CAIN-SENTINEL] Refusing to start retired container cain-mr2-node-4 (unit-proof); retire, do not revive
+heal_docker_container('cain-mr2-node-4') -> False  (expected False: refused, nothing started)
+
+Container state immediately after the proof:
+running=false exit=3 started=2026-11-16T11:35:26.468692332Z finished=2026-11-16T11:48:06.065956902Z

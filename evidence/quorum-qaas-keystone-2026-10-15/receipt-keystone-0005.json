@@ -1,0 +1,342 @@
+{
+ "client_id": "qaas-d4f988d149200f44fa6f55eb",
+ "cluster_id": "cain-mr-02",
+ "commit_qc": {
+  "bundle": {
+   "aggregate_signature": null,
+   "aggregation_algorithm": "ed25519-individual",
+   "algorithm_version": 1,
+   "bundle_hash": "3aae22dd6c4c786c4f586179a68293a86928a2376f63c437b9293464643934cd",
+   "individual_signatures": {
+    "cain-mr2-node-1": {
+     "cluster_id": "cain-mr-02",
+     "engine_version": "33.4-production-hardened",
+     "epoch": 1,
+     "msg_type": "COMMIT",
+     "nonce": "9b41862f7db24592a98b83a2b5b97508",
+     "payload": {
+      "prepared_cert_hash": "633e8f5579ecf882a265c6f73cb093451bb845e2d717ef3288ad8a07a34f8060",
+      "state_root_claim": "4cb5df5b139b1d18033d967f7c0fdf60e0f86b7e0a6e0f125a93dc23f440ef76"
+     },
+     "public_key_b64": "8P4PCtI04O2rvGpeOufwkU1RJnPdjMjth+L/UcerxI4=",
+     "request_digest": "420dace2c4440a1be3e1ade2058a050e209c76c0b1fb6587f026d44ddcb1c4c3",
+     "sender_id": "cain-mr2-node-1",
+     "sequence": 360172,
+     "signature_b64": "CTV4QsFUgA84Tnp/leYOP9SLb9Xv1RiJlmTqV9SL5wNmXMuP21NnR7sX5tYMm2jgdiQl1LQLqW3cp3Hc/Q1xAw==",
+     "timestamp": 1792091910.9710727,
+     "view": 180
+    },
+    "cain-mr2-node-2": {
+     "cluster_id": "cain-mr-02",
+     "engine_version": "33.4-production-hardened",
+     "epoch": 1,
+     "msg_type": "COMMIT",
+     "nonce": "33b88bfa70a74bff83cecb3090cde00f",
+     "payload": {
+      "prepared_cert_hash": "4cd3feddfc8a676efc9cd9a7e5e46dd6a2ceab5362a1bfd04601246e9a530202",
+      "state_root_claim": "4cb5df5b139b1d18033d967f7c0fdf60e0f86b7e0a6e0f125a93dc23f440ef76"
+     },
+     "public_key_b64": "u3OhqYRLR2Rys0byPlSE1vHcjPWVSLt3j4XzMv2EwGs=",
+     "request_digest": "420dace2c4440a1be3e1ade2058a050e209c76c0b1fb6587f026d44ddcb1c4c3",
+     "sender_id": "cain-mr2-node-2",
+     "sequence": 360172,
+     "signature_b64": "AO+L2em7so8yZuUpoxkqKIaOdwajqo2EvQQ5nmY9uDp9HcLNZdVTSrbiLFVixBCLq5bREMHKIY1WVQfhofAhCA==",
+     "timestamp": 1792091910.7790923,
+     "view": 180
+    },
+    "cain-mr2-node-4": {
+     "cluster_id": "cain-mr-02",
+     "engine_version": "33.4-production-hardened",
+     "epoch": 1,
+     "msg_type": "COMMIT",
+     "nonce": "31e6f8e95c3d4a0b8a2c0a4d34e666c8",
+     "payload": {
+      "prepared_cert_hash": "04fa4b18565f547af72c8c9dcde0b65630874d200d79e58f2637c955c82651a3",
+      "state_root_claim": "4cb5df5b139b1d18033d967f7c0fdf60e0f86b7e0a6e0f125a93dc23f440ef76"
+     },
+     "public_key_b64": "SqIx0XEixGU8RzpKPmVxA9P6k4udhRFeMx4CPTedc+o=",
+     "request_digest": "420dace2c4440a1be3e1ade2058a050e209c76c0b1fb6587f026d44ddcb1c4c3",
+     "sender_id": "cain-mr2-node-4",
+     "sequence": 360172,
+     "signature_b64": "DvjOn5a/2wqWkw4bgbEWOIiYXj7RzCECFkUphQsTaR2A2A53mELJdP0qbqxsczhNWccTZQ5SVbejLn10ISg5AA==",
+     "timestamp": 1792091910.7857308,
+     "view": 180
+    }
+   },
+   "signer_set": [
+    "cain-mr2-node-1",
+    "cain-mr2-node-2",
+    "cain-mr2-node-4"
+   ]
+  },
+  "bundle_hash": "3aae22dd6c4c786c4f586179a68293a86928a2376f63c437b9293464643934cd",
+  "certificate_hash": "93556dea579cf4bd6f31c03daaf469838225253f46d160e39fc917ce01587f7f",
+  "certificate_type": "COMMIT_QC",
+  "cluster_id": "cain-mr-02",
+  "configuration_hash": "9ad62c270187b9e16d2938370457ddc257cdf9849be61253f4319a5738387fd2",
+  "decision_hash": "86917f7c91b8ed46f625bc8fda2e1626316e1ded66ccacc818fa169e8e5938e7",
+  "epoch": 1,
+  "leader_proposal": null,
+  "leader_proposal_digest": null,
+  "parent_decision_hash": "0167f0312d4874ebb7ec485393a7344dca653d432ac8d8e408e74780042a52ec",
+  "proposal_digest": "420dace2c4440a1be3e1ade2058a050e209c76c0b1fb6587f026d44ddcb1c4c3",
+  "quorum": 3,
+  "quorum_policy": {
+   "f": 1,
+   "n": 4,
+   "quorum": 3,
+   "rule": "ceil((N+f+1)/2)"
+  },
+  "quorum_policy_hash": "13d05661a0b1d519909ca36ee4c21be59adc1384a0a7da6d906dc5248e86130c",
+  "sequence": 360172,
+  "signer_set": [
+   "cain-mr2-node-1",
+   "cain-mr2-node-2",
+   "cain-mr2-node-4"
+  ],
+  "view": 180
+ },
+ "configuration_hash": "9ad62c270187b9e16d2938370457ddc257cdf9849be61253f4319a5738387fd2",
+ "digest": "a1bc30b0789959bcaa4cfcd2f096a001e8758587f97bcd036096ca5fbfedc898",
+ "issued_at": "2026-10-15T19:18:42Z",
+ "membership": {
+  "cluster_id": "cain-mr-02",
+  "domain": "CAIN42/PBFT/MEMBERSHIP/v1",
+  "epoch": 1,
+  "f": 1,
+  "members": [
+   {
+    "node_id": "cain-mr2-node-1",
+    "public_key_b64": "8P4PCtI04O2rvGpeOufwkU1RJnPdjMjth+L/UcerxI4="
+   },
+   {
+    "node_id": "cain-mr2-node-2",
+    "public_key_b64": "u3OhqYRLR2Rys0byPlSE1vHcjPWVSLt3j4XzMv2EwGs="
+   },
+   {
+    "node_id": "cain-mr2-node-3",
+    "public_key_b64": "+x/1i4xlleDAdLt6vNaNfFaGVn8yo/N35Ax0mYAv2F8="
+   },
+   {
+    "node_id": "cain-mr2-node-4",
+    "public_key_b64": "SqIx0XEixGU8RzpKPmVxA9P6k4udhRFeMx4CPTedc+o="
+   }
+  ],
+  "n": 4,
+  "protocol": "PBFT/Castro-Liskov-1999+CAIN-Hardened",
+  "quorum": 3,
+  "view_change_join": 2,
+  "watermark_window": 100
+ },
+ "operation": {
+  "action": "qaas_notarize",
+  "data": {
+   "digest": "a1bc30b0789959bcaa4cfcd2f096a001e8758587f97bcd036096ca5fbfedc898",
+   "v": 1
+  },
+  "resource": "qaas"
+ },
+ "prepare_qc": {
+  "bundle": {
+   "aggregate_signature": null,
+   "aggregation_algorithm": "ed25519-individual",
+   "algorithm_version": 1,
+   "bundle_hash": "800c6db38b785d6876e6f9c857dcc2c3fa7f190c92c6aeab367866c8bc69b2ee",
+   "individual_signatures": {
+    "cain-mr2-node-1": {
+     "cluster_id": "cain-mr-02",
+     "engine_version": "33.4-production-hardened",
+     "epoch": 1,
+     "msg_type": "PREPARE",
+     "nonce": "42e1e797b8754845be973f76d2d174bf",
+     "payload": {
+      "pre_prepare": {
+       "cluster_id": "cain-mr-02",
+       "engine_version": "33.4-production-hardened",
+       "epoch": 1,
+       "msg_type": "PRE_PREPARE",
+       "nonce": "aaf6b508ec6c49d8970805776efa1dae",
+       "payload": {
+        "client_id": "qaas-d4f988d149200f44fa6f55eb",
+        "operation": {
+         "action": "qaas_notarize",
+         "data": {
+          "digest": "a1bc30b0789959bcaa4cfcd2f096a001e8758587f97bcd036096ca5fbfedc898",
+          "v": 1
+         },
+         "resource": "qaas"
+        },
+        "request_id": "keystone-5-a1bc30b0789959bc",
+        "requested_authority": "standard"
+       },
+       "public_key_b64": "8P4PCtI04O2rvGpeOufwkU1RJnPdjMjth+L/UcerxI4=",
+       "request_digest": "420dace2c4440a1be3e1ade2058a050e209c76c0b1fb6587f026d44ddcb1c4c3",
+       "sender_id": "cain-mr2-node-1",
+       "sequence": 360172,
+       "signature_b64": "4K9LMaDQtNuhQWL80vkXZ/o9KMpAv/ofmuXodaU3AAeR28bjqLWOoy7yG7BGNOIgiEraVR2SKB5eCJ2g+tGnDg==",
+       "timestamp": 1792091910.515385,
+       "view": 180
+      }
+     },
+     "public_key_b64": "8P4PCtI04O2rvGpeOufwkU1RJnPdjMjth+L/UcerxI4=",
+     "request_digest": "420dace2c4440a1be3e1ade2058a050e209c76c0b1fb6587f026d44ddcb1c4c3",
+     "sender_id": "cain-mr2-node-1",
+     "sequence": 360172,
+     "signature_b64": "s0ZIa/XIaZlKeVC/T4eYp3mKNVCTKq4PtTeC22zerlPEusk6Xrwlq3awojE1BglFGNGi2xOyVS4tBVBlkAdSBA==",
+     "timestamp": 1792091910.610351,
+     "view": 180
+    },
+    "cain-mr2-node-2": {
+     "cluster_id": "cain-mr-02",
+     "engine_version": "33.4-production-hardened",
+     "epoch": 1,
+     "msg_type": "PREPARE",
+     "nonce": "1a74801e1c284f1fad4a0db39056476a",
+     "payload": {
+      "pre_prepare": {
+       "cluster_id": "cain-mr-02",
+       "engine_version": "33.4-production-hardened",
+       "epoch": 1,
+       "msg_type": "PRE_PREPARE",
+       "nonce": "aaf6b508ec6c49d8970805776efa1dae",
+       "payload": {
+        "client_id": "qaas-d4f988d149200f44fa6f55eb",
+        "operation": {
+         "action": "qaas_notarize",
+         "data": {
+          "digest": "a1bc30b0789959bcaa4cfcd2f096a001e8758587f97bcd036096ca5fbfedc898",
+          "v": 1
+         },
+         "resource": "qaas"
+        },
+        "request_id": "keystone-5-a1bc30b0789959bc",
+        "requested_authority": "standard"
+       },
+       "public_key_b64": "8P4PCtI04O2rvGpeOufwkU1RJnPdjMjth+L/UcerxI4=",
+       "request_digest": "420dace2c4440a1be3e1ade2058a050e209c76c0b1fb6587f026d44ddcb1c4c3",
+       "sender_id": "cain-mr2-node-1",
+       "sequence": 360172,
+       "signature_b64": "4K9LMaDQtNuhQWL80vkXZ/o9KMpAv/ofmuXodaU3AAeR28bjqLWOoy7yG7BGNOIgiEraVR2SKB5eCJ2g+tGnDg==",
+       "timestamp": 1792091910.515385,
+       "view": 180
+      },
+      "pre_prepare_digest": "1fa3da0a9ef4a7a15b49d0a92b454a90f55b4f96f6a2b222f32349b2c1f74fc1"
+     },
+     "public_key_b64": "u3OhqYRLR2Rys0byPlSE1vHcjPWVSLt3j4XzMv2EwGs=",
+     "request_digest": "420dace2c4440a1be3e1ade2058a050e209c76c0b1fb6587f026d44ddcb1c4c3",
+     "sender_id": "cain-mr2-node-2",
+     "sequence": 360172,
+     "signature_b64": "BaUdF7MzdCJRROfOtEzcWt9bz1HlgqcpjUtkFhESJ/p3Ktmwzw1sbGhB4OE/1tnzJI5yZiin1Ed6N5wjwDTuAw==",
+     "timestamp": 1792091910.7399015,
+     "view": 180
+    },
+    "cain-mr2-node-3": {
+     "cluster_id": "cain-mr-02",
+     "engine_version": "33.4-production-hardened",
+     "epoch": 1,
+     "msg_type": "PREPARE",
+     "nonce": "8eb741ba53b14c2c98bade245582feba",
+     "payload": {
+      "pre_prepare": {
+       "cluster_id": "cain-mr-02",
+       "engine_version": "33.4-production-hardened",
+       "epoch": 1,
+       "msg_type": "PRE_PREPARE",
+       "nonce": "aaf6b508ec6c49d8970805776efa1dae",
+       "payload": {
+        "client_id": "qaas-d4f988d149200f44fa6f55eb",
+        "operation": {
+         "action": "qaas_notarize",
+         "data": {
+          "digest": "a1bc30b0789959bcaa4cfcd2f096a001e8758587f97bcd036096ca5fbfedc898",
+          "v": 1
+         },
+         "resource": "qaas"
+        },
+        "request_id": "keystone-5-a1bc30b0789959bc",
+        "requested_authority": "standard"
+       },
+       "public_key_b64": "8P4PCtI04O2rvGpeOufwkU1RJnPdjMjth+L/UcerxI4=",
+       "request_digest": "420dace2c4440a1be3e1ade2058a050e209c76c0b1fb6587f026d44ddcb1c4c3",
+       "sender_id": "cain-mr2-node-1",
+       "sequence": 360172,
+       "signature_b64": "4K9LMaDQtNuhQWL80vkXZ/o9KMpAv/ofmuXodaU3AAeR28bjqLWOoy7yG7BGNOIgiEraVR2SKB5eCJ2g+tGnDg==",
+       "timestamp": 1792091910.515385,
+       "view": 180
+      },
+      "pre_prepare_digest": "1fa3da0a9ef4a7a15b49d0a92b454a90f55b4f96f6a2b222f32349b2c1f74fc1"
+     },
+     "public_key_b64": "+x/1i4xlleDAdLt6vNaNfFaGVn8yo/N35Ax0mYAv2F8=",
+     "request_digest": "420dace2c4440a1be3e1ade2058a050e209c76c0b1fb6587f026d44ddcb1c4c3",
+     "sender_id": "cain-mr2-node-3",
+     "sequence": 360172,
+     "signature_b64": "dQ8junbKkYwR+Fqi4Csec7VO2gaL+EdHaeRNNCuvhtdnzIOqUQa2fh9eLCtQENoLd0DqZCx6wqQ/eusyoEJJBg==",
+     "timestamp": 1792091910.7188785,
+     "view": 180
+    }
+   },
+   "signer_set": [
+    "cain-mr2-node-1",
+    "cain-mr2-node-2",
+    "cain-mr2-node-3"
+   ]
+  },
+  "bundle_hash": "800c6db38b785d6876e6f9c857dcc2c3fa7f190c92c6aeab367866c8bc69b2ee",
+  "certificate_hash": "f9c19e76d58c450ecd7560bb216425790fa8818e3a4eee951cddd6dc9630490a",
+  "certificate_type": "PREPARE_QC",
+  "cluster_id": "cain-mr-02",
+  "configuration_hash": "9ad62c270187b9e16d2938370457ddc257cdf9849be61253f4319a5738387fd2",
+  "decision_hash": "86917f7c91b8ed46f625bc8fda2e1626316e1ded66ccacc818fa169e8e5938e7",
+  "epoch": 1,
+  "leader_proposal": {
+   "cluster_id": "cain-mr-02",
+   "engine_version": "33.4-production-hardened",
+   "epoch": 1,
+   "msg_type": "PRE_PREPARE",
+   "nonce": "aaf6b508ec6c49d8970805776efa1dae",
+   "payload": {
+    "client_id": "qaas-d4f988d149200f44fa6f55eb",
+    "operation": {
+     "action": "qaas_notarize",
+     "data": {
+      "digest": "a1bc30b0789959bcaa4cfcd2f096a001e8758587f97bcd036096ca5fbfedc898",
+      "v": 1
+     },
+     "resource": "qaas"
+    },
+    "request_id": "keystone-5-a1bc30b0789959bc",
+    "requested_authority": "standard"
+   },
+   "public_key_b64": "8P4PCtI04O2rvGpeOufwkU1RJnPdjMjth+L/UcerxI4=",
+   "request_digest": "420dace2c4440a1be3e1ade2058a050e209c76c0b1fb6587f026d44ddcb1c4c3",
+   "sender_id": "cain-mr2-node-1",
+   "sequence": 360172,
+   "signature_b64": "4K9LMaDQtNuhQWL80vkXZ/o9KMpAv/ofmuXodaU3AAeR28bjqLWOoy7yG7BGNOIgiEraVR2SKB5eCJ2g+tGnDg==",
+   "timestamp": 1792091910.515385,
+   "view": 180
+  },
+  "leader_proposal_digest": "1fa3da0a9ef4a7a15b49d0a92b454a90f55b4f96f6a2b222f32349b2c1f74fc1",
+  "parent_decision_hash": "0167f0312d4874ebb7ec485393a7344dca653d432ac8d8e408e74780042a52ec",
+  "proposal_digest": "420dace2c4440a1be3e1ade2058a050e209c76c0b1fb6587f026d44ddcb1c4c3",
+  "quorum": 3,
+  "quorum_policy": {
+   "f": 1,
+   "n": 4,
+   "quorum": 3,
+   "rule": "ceil((N+f+1)/2)"
+  },
+  "quorum_policy_hash": "13d05661a0b1d519909ca36ee4c21be59adc1384a0a7da6d906dc5248e86130c",
+  "sequence": 360172,
+  "signer_set": [
+   "cain-mr2-node-1",
+   "cain-mr2-node-2",
+   "cain-mr2-node-3"
+  ],
+  "view": 180
+ },
+ "request_id": "keystone-5-a1bc30b0789959bc",
+ "sequence": 360172,
+ "served_by": "cain-mr2-node-1",
+ "type": "CAIN42/QUORUM-QAAS/RECEIPT/v1",
+ "verify": "python3 verify_qaas_receipt.py receipt.json --pin <configuration_hash from https://cainstudio.online/api/v1/live-cluster/membership?cluster=cain-mr-02>"
+}

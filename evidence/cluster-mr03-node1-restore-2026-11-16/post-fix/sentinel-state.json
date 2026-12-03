@@ -1,0 +1,166 @@
+{
+ "schema": "cain42.sentinel_guardian.v1",
+ "overall_status": "HEALTHY",
+ "generated_at": "2026-11-16T11:48:53.268489+00:00",
+ "uptime_seconds": 628,
+ "mode": "autonomous_enforce_and_heal",
+ "components": {
+  "gateway_runtime": {
+   "name": "gateway_runtime",
+   "category": "runtime",
+   "status": "HEALTHY",
+   "last_checked": "2026-11-16T11:48:48.284226+00:00",
+   "consecutive_failures": 0,
+   "total_restarts": 0,
+   "last_restart": null,
+   "details": {
+    "http_code": 200,
+    "latency_ok": true
+   }
+  },
+  "clawx_site": {
+   "name": "clawx_site",
+   "category": "runtime",
+   "status": "HEALTHY",
+   "last_checked": "2026-11-16T11:48:48.308010+00:00",
+   "consecutive_failures": 0,
+   "total_restarts": 0,
+   "last_restart": null,
+   "details": {}
+  },
+  "docker_cain-traefik": {
+   "name": "docker_cain-traefik",
+   "category": "container",
+   "status": "HEALTHY",
+   "last_checked": "2026-11-16T11:48:52.499463+00:00",
+   "consecutive_failures": 0,
+   "total_restarts": 0,
+   "last_restart": null,
+   "details": {
+    "docker_status": "Up 2 days"
+   }
+  },
+  "docker_cain-mr3-node-1": {
+   "name": "docker_cain-mr3-node-1",
+   "category": "container",
+   "status": "HEALTHY",
+   "last_checked": "2026-11-16T11:48:52.499477+00:00",
+   "consecutive_failures": 0,
+   "total_restarts": 0,
+   "last_restart": null,
+   "details": {
+    "docker_status": "Up 11 minutes (healthy)"
+   }
+  },
+  "docker_cain-mr-node-1": {
+   "name": "docker_cain-mr-node-1",
+   "category": "container",
+   "status": "HEALTHY",
+   "last_checked": "2026-11-16T11:48:52.499486+00:00",
+   "consecutive_failures": 0,
+   "total_restarts": 0,
+   "last_restart": null,
+   "details": {
+    "docker_status": "Up 7 days (healthy)"
+   }
+  },
+  "docker_cain-opa": {
+   "name": "docker_cain-opa",
+   "category": "container",
+   "status": "HEALTHY",
+   "last_checked": "2026-11-16T11:48:52.499495+00:00",
+   "consecutive_failures": 0,
+   "total_restarts": 0,
+   "last_restart": null,
+   "details": {
+    "docker_status": "Up 7 days"
+   }
+  },
+  "cluster_cain-mr-03": {
+   "name": "cluster_cain-mr-03",
+   "category": "consensus",
+   "status": "HEALTHY",
+   "last_checked": "2026-11-16T11:48:52.499512+00:00",
+   "consecutive_failures": 0,
+   "total_restarts": 0,
+   "last_restart": null,
+   "details": {
+    "verdict": "HEALTHY",
+    "height": 11508,
+    "reachable": 4,
+    "quorum": 3
+   }
+  },
+  "cluster_cain-mr-01": {
+   "name": "cluster_cain-mr-01",
+   "category": "consensus",
+   "status": "HEALTHY",
+   "last_checked": "2026-11-16T11:48:52.769690+00:00",
+   "consecutive_failures": 0,
+   "total_restarts": 0,
+   "last_restart": null,
+   "details": {
+    "verdict": "HEALTHY",
+    "height": 143278,
+    "reachable": 4,
+    "quorum": 3
+   }
+  },
+  "edge_cainstudio.online": {
+   "name": "edge_cainstudio.online",
+   "category": "edge",
+   "status": "HEALTHY",
+   "last_checked": "2026-11-16T11:48:53.123441+00:00",
+   "consecutive_failures": 0,
+   "total_restarts": 0,
+   "last_restart": null,
+   "details": {
+    "http_code": 200
+   }
+  },
+  "edge_mcpgate.online": {
+   "name": "edge_mcpgate.online",
+   "category": "edge",
+   "status": "HEALTHY",
+   "last_checked": "2026-11-16T11:48:53.170527+00:00",
+   "consecutive_failures": 0,
+   "total_restarts": 0,
+   "last_restart": null,
+   "details": {
+    "http_code": 200
+   }
+  },
+  "edge_clawx.click": {
+   "name": "edge_clawx.click",
+   "category": "edge",
+   "status": "HEALTHY",
+   "last_checked": "2026-11-16T11:48:53.215102+00:00",
+   "consecutive_failures": 0,
+   "total_restarts": 0,
+   "last_restart": null,
+   "details": {
+    "http_code": 200
+   }
+  },
+  "system_resources": {
+   "name": "system_resources",
+   "category": "resource",
+   "status": "HEALTHY",
+   "last_checked": "2026-11-16T11:48:53.268173+00:00",
+   "consecutive_failures": 0,
+   "total_restarts": 0,
+   "last_restart": null,
+   "details": {
+    "mem_available_mb": 15200,
+    "swap_free_mb": 0
+   }
+  }
+ },
+ "summary": {
+  "total_components": 12,
+  "healthy": 12,
+  "degraded": 0,
+  "failed": 0
+ },
+ "state_sha256": "151301c48deb7b53af6510324dbc5b260d3e076aeb476296878c8e187f03588f"
+}

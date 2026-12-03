@@ -1,0 +1,25 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>CAIN-42 cluster evolution evidence — 2026-11-15</title>
+<style>body{font:16px/1.5 system-ui,sans-serif;max-width:1000px;margin:2rem auto;padding:0 1rem;background:#0b1220;color:#e5e7eb}a{color:#7dd3fc}table{border-collapse:collapse;width:100%}td,th{border-bottom:1px solid #263244;padding:.5rem;text-align:left}code{color:#a7f3d0}</style></head><body>
+<h1>CAIN-42 cluster evolution evidence</h1>
+<div style="border:2px solid #f59e0b;background:rgba(245,158,11,.10);padding:14px 16px;border-radius:10px;margin:14px 0"><b>OPERATOR-ATTESTED outage correction (2026-11-16).</b> The founder reports the Vultr account was locked for a missed payment; the cluster hosts became inaccessible; after payment, access was restored. This explains the outage/reboot window and why the follow-on soak stopped at 1.636 h. It does <b>not</b> explain the PBFT equivocation in this bundle, which remains a separate open code-level finding; <code>cain-mr-02</code> stays quarantined. Evidence class: <code>FOUNDER_ATTESTED_UNVERIFIED</code>. <a href="ADDENDUM-2026-11-16-VULTR-OUTAGE.md">Read the addendum</a>.</div>
+<p><b>Status:</b> old <code>cain-mr-02</code> quarantined after a valid equivocation proof; clean <code>cain-mr-03</code> 4-node cluster running; 48-hour soak <b>RUNNING</b>, checkpoint 0 <b>VALID</b>.</p>
+<table><tr><th>Artifact</th><th>What it proves</th></tr>
+<tr><td><a href="README.md">README.md</a></td><td>The full incident, repair and current status</td></tr>
+<tr><td><a href="EQUIVOCATION-PROOF.json">EQUIVOCATION-PROOF.json</a></td><td>Two signed PRE_PREPAREs from node-4 at view 3439/sequence 1874688, different digests</td></tr>
+<tr><td><a href="INCIDENT.md">INCIDENT.md</a></td><td>Forensic report, including the 1,069,076 sequence skew</td></tr>
+<tr><td><a href="soak-checkpoint-0/checkpoint-0000.json">checkpoint-0000.json</a></td><td>Signed, hash-chained checkpoint 0; 48 quorum certificates</td></tr>
+<tr><td><a href="SOAK-CHECKPOINT-0-VERDICT.txt">SOAK-CHECKPOINT-0-VERDICT.txt</a></td><td>Offline verifier verdict: VALID / RUNNING</td></tr>
+<tr><td><a href="CLUSTER-STATUS.json">CLUSTER-STATUS.json</a></td><td>4/4 HEALTHY, same commit index and state hash, zero quarantines</td></tr>
+<tr><td><a href="SOAK-STATUS.json">SOAK-STATUS.json</a></td><td>Live soak counters and heartbeat</td></tr>
+<tr><td><a href="LEGACY-24H-PASS.txt">LEGACY-24H-PASS.txt</a></td><td>The prior 24-hour run: 25 checkpoints, 67 faults/restarts, 0 divergences, PASS</td></tr>
+<tr><td><a href="CHANGES.md">CHANGES.md</a></td><td>Primary non-equivocation guard and soak preflight fixes</td></tr>
+<tr><td><a href="TEST-RESULTS.txt">TEST-RESULTS.txt</a></td><td>63 PBFT tests passed</td></tr>
+<tr><td><a href="SNAPSHOT-MANIFEST.json">SNAPSHOT-MANIFEST.json</a></td><td>Hashes of the pre-restore snapshots</td></tr>
+<tr><td><a href="MANIFEST.json">MANIFEST.json</a></td><td>SHA-256 of every file in this bundle</td></tr></table>
+<h2>Verify</h2>
+<pre><code>BASE=https://clawx.click/evidence/cluster-evolution-2026-11-15
+curl -so verify_soak.py "$BASE/soak-checkpoint-0/verify_soak.py.txt"
+curl -so verify_pbft_qc_bundle.py "$BASE/soak-checkpoint-0/verify_pbft_qc_bundle.py.txt"
+python3 verify_soak.py "$BASE/soak-checkpoint-0/"</code></pre>
+<p><b>Limits:</b> the 48-hour run is not complete; there is no third-party audit; the quorum is vendor-operated; the old cluster is quarantined and must not be used for customer anchoring.</p>
+</body></html>

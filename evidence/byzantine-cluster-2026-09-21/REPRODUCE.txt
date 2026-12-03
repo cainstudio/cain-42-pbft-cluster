@@ -1,0 +1,19 @@
+# Reproducing this bundle (git f2d7c6aa197791789de85d4a07eaf81c926fa0c1)
+
+Validate a published copy (needs Python 3; `cryptography` for the signature check):
+
+    curl -sO https://<site>/<path>/verify_cluster_bundle.py.txt && mv verify_cluster_bundle.py.txt verify_cluster_bundle.py
+    curl -sO https://<site>/<path>/cluster_probe.py.txt         && mv cluster_probe.py.txt cluster_probe.py
+    python3 verify_cluster_bundle.py https://<site>/<path>/ --live
+
+Probe the live cluster directly (read-only GETs, no CAIN code):
+
+    python3 cluster_probe.py https://cainstudio.online          # or https://mcpgate.online, https://clawx.click
+
+Files are published with a .txt suffix where needed because one site's static server only serves .html .css .js .json .txt .ico .svg .xml.
+
+## Limitations
+* Self-attested: the same operator runs the cluster, the tests and the signing key.
+* The probe observes what nodes REPORT. A node lying about its quorum or version is not detected by a read-only probe; the signed proofs are the part that cannot be faked without the key.
+* No fault was injected into the live cluster; Byzantine behaviour is exercised by the tests, in an isolated copy.
+* Status: PRE-PRODUCTION.

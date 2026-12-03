@@ -1,0 +1,28 @@
+VALID    checkpoint-0000.json  t=   0.00 h  height 131468  48 certificates verified
+VALID    checkpoint-0001.json  t=   1.01 h  height 131953  48 certificates verified
+VALID    checkpoint-0002.json  t=   2.01 h  height 132420  48 certificates verified
+VALID    checkpoint-0003.json  t=   3.02 h  height 132828  48 certificates verified
+VALID    checkpoint-0004.json  t=   4.02 h  height 133304  48 certificates verified
+VALID    checkpoint-0005.json  t=   5.01 h  height 133794  48 certificates verified
+VALID    checkpoint-0006.json  t=   6.01 h  height 134287  48 certificates verified
+VALID    checkpoint-0007.json  t=   7.01 h  height 134778  48 certificates verified
+VALID    checkpoint-0008.json  t=   8.01 h  height 135252  48 certificates verified
+VALID    checkpoint-0009.json  t=   9.02 h  height 135618  48 certificates verified
+VALID    checkpoint-0010.json  t=  10.01 h  height 135992  48 certificates verified
+VALID    checkpoint-0011.json  t=  11.02 h  height 136464  48 certificates verified
+VALID    checkpoint-0012.json  t=  12.02 h  height 136960  48 certificates verified
+VALID    checkpoint-0013.json  t=  13.02 h  height 137452  48 certificates verified
+VALID    checkpoint-0014.json  t=  14.02 h  height 137946  48 certificates verified
+VALID    checkpoint-0015.json  t=  15.02 h  height 138425  48 certificates verified
+VALID    checkpoint-0016.json  t=  16.02 h  height 138920  48 certificates verified
+VALID    checkpoint-0017.json  t=  17.03 h  height 139406  48 certificates verified
+VALID    checkpoint-0018.json  t=  18.03 h  height 139893  48 certificates verified
+VALID    checkpoint-0019.json  t=  19.03 h  height 140371  48 certificates verified
+VALID    checkpoint-0020.json  t=  20.04 h  height 140800  48 certificates verified
+VALID    checkpoint-0021.json  t=  21.02 h  height 141277  48 certificates verified
+VALID    checkpoint-0022.json  t=  22.03 h  height 141763  48 certificates verified
+VALID    checkpoint-0023.json  t=  23.03 h  height 142214  48 certificates verified
+VALID    checkpoint-0024.json  t=  24.00 h  height 142689  48 certificates verified
+
+counters: {'allow': 10994, 'anomalies': 0, 'cached_replies': 0, 'check_errors': 204, 'checkpoints': 24, 'checks': 11013, 'dag_submits': 0, 'deny': 177, 'divergences': 0, 'errors': 48, 'fault_command_failures': 0, 'faults': 67, 'requests': 11171, 'restarts': 67, 'view_changes_seen': 272}
+VERDICT: PASS

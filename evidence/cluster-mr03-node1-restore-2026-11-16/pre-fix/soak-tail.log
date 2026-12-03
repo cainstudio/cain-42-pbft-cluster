@@ -1,0 +1,60 @@
+2026-11-16T11:21:42Z CHECK ERROR (state comparison skipped): ConnectError: [Errno 111] Connection refused
+2026-11-16T11:21:48Z CHECK ERROR (state comparison skipped): ConnectError: [Errno 111] Connection refused
+2026-11-16T11:21:55Z CHECK ERROR (state comparison skipped): ConnectError: [Errno 111] Connection refused
+2026-11-16T11:22:02Z CHECK ERROR (state comparison skipped): ConnectError: [Errno 111] Connection refused
+2026-11-16T11:22:08Z CHECK ERROR (state comparison skipped): ConnectError: [Errno 111] Connection refused
+2026-11-16T11:22:15Z CHECK ERROR (state comparison skipped): ConnectError: [Errno 111] Connection refused
+2026-11-16T11:22:22Z CHECK ERROR (state comparison skipped): ConnectError: [Errno 111] Connection refused
+2026-11-16T11:22:28Z CHECK ERROR (state comparison skipped): ConnectError: [Errno 111] Connection refused
+2026-11-16T11:22:35Z CHECK ERROR (state comparison skipped): ConnectError: [Errno 111] Connection refused
+2026-11-16T11:22:41Z CHECK ERROR (state comparison skipped): ConnectError: [Errno 111] Connection refused
+2026-11-16T11:22:48Z CHECK ERROR (state comparison skipped): ConnectError: [Errno 111] Connection refused
+2026-11-16T11:22:54Z CHECK ERROR (state comparison skipped): ConnectError: [Errno 111] Connection refused
+2026-11-16T11:23:00Z CHECK ERROR (state comparison skipped): ConnectError: [Errno 111] Connection refused
+2026-11-16T11:23:07Z CHECK ERROR (state comparison skipped): ConnectError: [Errno 111] Connection refused
+2026-11-16T11:23:14Z CHECK ERROR (state comparison skipped): ConnectError: [Errno 111] Connection refused
+2026-11-16T11:23:20Z CHECK ERROR (state comparison skipped): ConnectError: [Errno 111] Connection refused
+2026-11-16T11:23:26Z CHECK ERROR (state comparison skipped): ConnectError: [Errno 111] Connection refused
+2026-11-16T11:23:32Z CHECK ERROR (state comparison skipped): ConnectError: [Errno 111] Connection refused
+2026-11-16T11:23:38Z CHECK ERROR (state comparison skipped): ConnectError: [Errno 111] Connection refused
+2026-11-16T11:23:45Z CHECK ERROR (state comparison skipped): ConnectError: [Errno 111] Connection refused
+2026-11-16T11:23:52Z fault: killed cain-mr3-node-3 (mia)
+2026-11-16T11:23:52Z CHECK ERROR (state comparison skipped): ConnectError: [Errno 111] Connection refused
+2026-11-16T11:23:59Z CHECK ERROR (state comparison skipped): ConnectError: [Errno 111] Connection refused
+2026-11-16T11:24:07Z CHECK ERROR (state comparison skipped): ConnectError: [Errno 111] Connection refused
+2026-11-16T11:24:14Z CHECK ERROR (state comparison skipped): ConnectError: [Errno 111] Connection refused
+2026-11-16T11:24:22Z CHECK ERROR (state comparison skipped): ConnectError: [Errno 111] Connection refused
+2026-11-16T11:24:30Z CHECK ERROR (state comparison skipped): ConnectError: [Errno 111] Connection refused
+2026-11-16T11:24:36Z CHECK ERROR (state comparison skipped): ConnectError: [Errno 111] Connection refused
+2026-11-16T11:24:42Z CHECK ERROR (state comparison skipped): ConnectError: [Errno 111] Connection refused
+2026-11-16T11:24:48Z CHECK ERROR (state comparison skipped): ConnectError: [Errno 111] Connection refused
+2026-11-16T11:24:55Z fault: restarted cain-mr3-node-3
+2026-11-16T11:24:55Z CHECK ERROR (state comparison skipped): ConnectError: [Errno 111] Connection refused
+2026-11-16T11:25:03Z CHECK ERROR (state comparison skipped): ConnectError: [Errno 111] Connection refused
+2026-11-16T11:25:09Z CHECK ERROR (state comparison skipped): ConnectError: [Errno 111] Connection refused
+2026-11-16T11:25:16Z CHECK ERROR (state comparison skipped): ConnectError: [Errno 111] Connection refused
+2026-11-16T11:25:23Z CHECK ERROR (state comparison skipped): ConnectError: [Errno 111] Connection refused
+2026-11-16T11:25:30Z CHECK ERROR (state comparison skipped): ConnectError: [Errno 111] Connection refused
+2026-11-16T11:25:37Z CHECK ERROR (state comparison skipped): ConnectError: [Errno 111] Connection refused
+2026-11-16T11:25:44Z CHECK ERROR (state comparison skipped): ConnectError: [Errno 111] Connection refused
+2026-11-16T11:25:50Z CHECK ERROR (state comparison skipped): ConnectError: [Errno 111] Connection refused
+2026-11-16T11:25:57Z CHECK ERROR (state comparison skipped): ConnectError: [Errno 111] Connection refused
+2026-11-16T11:26:04Z CHECK ERROR (state comparison skipped): ConnectError: [Errno 111] Connection refused
+2026-11-16T11:26:11Z CHECK ERROR (state comparison skipped): ConnectError: [Errno 111] Connection refused
+2026-11-16T11:26:17Z CHECK ERROR (state comparison skipped): ConnectError: [Errno 111] Connection refused
+2026-11-16T11:26:23Z CHECK ERROR (state comparison skipped): ConnectError: [Errno 111] Connection refused
+2026-11-16T11:26:29Z CHECK ERROR (state comparison skipped): ConnectError: [Errno 111] Connection refused
+2026-11-16T11:26:36Z CHECK ERROR (state comparison skipped): ConnectError: [Errno 111] Connection refused
+2026-11-16T11:26:42Z CHECK ERROR (state comparison skipped): ConnectError: [Errno 111] Connection refused
+2026-11-16T11:26:49Z CHECK ERROR (state comparison skipped): ConnectError: [Errno 111] Connection refused
+2026-11-16T11:26:55Z CHECK ERROR (state comparison skipped): ConnectError: [Errno 111] Connection refused
+2026-11-16T11:27:02Z CHECK ERROR (state comparison skipped): ConnectError: [Errno 111] Connection refused
+2026-11-16T11:27:09Z CHECK ERROR (state comparison skipped): ConnectError: [Errno 111] Connection refused
+2026-11-16T11:27:16Z CHECK ERROR (state comparison skipped): ConnectError: [Errno 111] Connection refused
+2026-11-16T11:27:22Z CHECK ERROR (state comparison skipped): ConnectError: [Errno 111] Connection refused
+2026-11-16T11:27:48Z CHECK ERROR (state comparison skipped): ReadTimeout: timed out
+2026-11-16T11:28:06Z CHECK ERROR (state comparison skipped): ReadTimeout: timed out
+2026-11-16T11:28:24Z CHECK ERROR (state comparison skipped): ReadTimeout: timed out
+2026-11-16T11:28:44Z CHECK ERROR (state comparison skipped): ReadTimeout: timed out
+2026-11-16T11:29:04Z CHECK ERROR (state comparison skipped): ReadTimeout: timed out
+2026-11-16T11:29:48Z CHECK ERROR (state comparison skipped): ReadTimeout: timed out

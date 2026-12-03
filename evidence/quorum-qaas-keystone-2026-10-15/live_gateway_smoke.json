@@ -1,0 +1,52 @@
+{
+ "at": "2026-10-15T19:40:44Z",
+ "checks": [
+  {
+   "check": "public status answers",
+   "detail": "health DEGRADED",
+   "ok": true
+  },
+  {
+   "check": "notarize without an API key is refused",
+   "detail": "HTTP 401",
+   "ok": true
+  },
+  {
+   "check": "notarize with a bad API key is refused",
+   "detail": "HTTP 401",
+   "ok": true
+  },
+  {
+   "check": "malformed digest is refused",
+   "detail": "HTTP 400",
+   "ok": true
+  },
+  {
+   "check": "notarize with a real customer key over the public internet",
+   "detail": "HTTP 200, seq 360208, 40111 ms",
+   "ok": true
+  },
+  {
+   "check": "receipt verifies offline with the standalone verifier",
+   "detail": "NOTARIZED",
+   "ok": true
+  },
+  {
+   "check": "public /verify agrees",
+   "detail": "NOTARIZED",
+   "ok": true
+  },
+  {
+   "check": "public /verify rejects a tampered receipt",
+   "detail": "NOT_VERIFIED",
+   "ok": true
+  },
+  {
+   "check": "certificates carry a pseudonym, not the account",
+   "detail": "",
+   "ok": true
+  }
+ ],
+ "latency_ms": 40111,
+ "verdict": "PASS"
+}

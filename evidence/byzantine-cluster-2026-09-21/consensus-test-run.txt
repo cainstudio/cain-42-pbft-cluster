@@ -1,0 +1,13 @@
+# Consensus and Byzantine test suites, one pytest process per suite, serial, isolated copy of the tree at git f2d7c6aa197791789de85d4a07eaf81c926fa0c1, 2026-09-21T18:33:12Z
+# (file paths and module names withheld)
+ 19 passed in 5.44s  :: suite: cain34 pbft cluster
+ 40 passed in 0.29s  :: suite: cain35 proof carrying cluster
+ 7 passed in 0.17s  :: suite: cain35 independent verifier
+ 3 passed in 18.92s  :: suite: multiprocess bft evidence
+ 1 passed in 0.20s  :: suite: cain42 byzantine verifier
+ 12 passed in 0.26s  :: suite: cain42 byzantine swarm
+ 16 passed in 0.21s  :: suite: distributed trust
+ 13 passed in 0.46s  :: suite: distributed production
+ 2 passed in 0.12s  :: suite: multi region pbft
+ 7 passed in 0.20s  :: suite: liveness detection 28
+

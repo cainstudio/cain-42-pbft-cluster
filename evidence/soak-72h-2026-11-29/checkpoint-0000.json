@@ -1,0 +1,520 @@
+{
+ "at": "2026-11-28T23:40:30Z",
+ "checkpoint": 0,
+ "checkpoint_hash": "fdc224dde614ada7cbe4c019ee478658245a4c4f7991fe533d2854595593373e",
+ "cluster_id": "cain42-soak72-a80878f",
+ "configuration_hash": "653f04f0dad8a3ed241a74c9c1c03b3c2d1f0db8050d7951e9d283ae64898fc3",
+ "counters": {
+  "allow": 0,
+  "anomalies": 0,
+  "check_errors": 0,
+  "checkpoints": 0,
+  "checks": 0,
+  "dag_submits": 0,
+  "deny": 0,
+  "divergences": 0,
+  "errors": 0,
+  "faults": 0,
+  "requests": 0,
+  "restarts": 0,
+  "view_changes_seen": 0
+ },
+ "domain": "CAIN42/SOAK72/CHECKPOINT/v1",
+ "elapsed_hours": 0.0,
+ "enforcement": {
+  "allow": {
+   "actor": "agent:soak-operator",
+   "authorized_action_hash": "c02f1a7f837444fde56651c53379ce40663172f1d4734798a9eb4aad1419fc64",
+   "certificate_id": "bff6deeeb16f234aeed684658126d408dfa3359e202f70fb5575eec8b75e9580",
+   "chain_head_after": "0a028a86cc40553ef38ecf0c69a779b93c807936654037bfe348943d431f8467",
+   "checks": [
+    "certificate",
+    "time_bound",
+    "action_continuity",
+    "capability_scope",
+    "identity",
+    "security_context_continuity",
+    "single_use"
+   ],
+   "cluster_id": "cain42-soak72-a80878f",
+   "consensus_certificate_hash": "08a97751782efa6961e7b1b85269db2ebdc66cd99b905027ae628325a20f4ce7",
+   "decided_at": 1795909229.992,
+   "decision": "ALLOW",
+   "decision_hash": "5d59fb45cbd34adb7377eadc26e41a0ead29c9127ccdfd2f343df4d235e31998",
+   "domain": "CAIN42/MCPGATE/ENFORCEMENT/v1",
+   "epoch": 1,
+   "executed_action_hash": "c02f1a7f837444fde56651c53379ce40663172f1d4734798a9eb4aad1419fc64",
+   "expiration": 1795910129.563,
+   "gate_id": "mcpgate-soak72",
+   "gate_public_key_b64": "Ab4UT+OMe+HvzJxiAMREkHa2Jbjk6vrjZBw7lspewSk=",
+   "gate_signature_b64": "Ty6kogNzfFUS3Kpjz2dB4JqvkhjJ9tRJr2+GOCKpP4TkOxFvm2Wo14/rSuxCjd7gWdPT0XmfVAbK0vNrB39yBQ==",
+   "proof_hash": "5e41330708da12db49ca81d1568f82a7631d799cd8c06b6f2bbec6be71cdf5de",
+   "security_context_hash": "432737ce8d7f615b24ed932d2fe2e117850a70d0ba597f3321af5672ab8fa459",
+   "sequence": 1,
+   "tenant": "soak",
+   "tool": "kv_write",
+   "view": 0
+  },
+  "certificate": {
+   "body": {
+    "action_hash": "c02f1a7f837444fde56651c53379ce40663172f1d4734798a9eb4aad1419fc64",
+    "authorized_action": {
+     "action": "kv_write",
+     "data": {
+      "n": 0
+     },
+     "resource": "soak/checkpoint-0"
+    },
+    "certificate_id": "bff6deeeb16f234aeed684658126d408dfa3359e202f70fb5575eec8b75e9580",
+    "cluster_id": "cain42-soak72-a80878f",
+    "consensus_certificate_hash": "08a97751782efa6961e7b1b85269db2ebdc66cd99b905027ae628325a20f4ce7",
+    "decision_hash": "5d59fb45cbd34adb7377eadc26e41a0ead29c9127ccdfd2f343df4d235e31998",
+    "domain": "CAIN42/PBFT/AUTHORIZATION-CERTIFICATE/v1",
+    "epoch": 1,
+    "expiration": 1795910129.563,
+    "identity": {
+     "client_id": "agent:soak-operator",
+     "identity_hash": "UNBOUND"
+    },
+    "issued_at": 1795909229.979,
+    "issuer": "soak72-node-1",
+    "policy_hash": "UNBOUND",
+    "request_digest": "a83644df95275ba8c332afe91583a5471d23f013b7f6f04e1f08cb40e922a97f",
+    "risk_state_hash": "sha256:risk",
+    "scope": "kv_write:soak/",
+    "security_context_bound_fields": [
+     "agent_identity",
+     "attestation",
+     "policy",
+     "trust_state",
+     "trajectory_state",
+     "risk_state",
+     "authorization_scope",
+     "configuration",
+     "epoch"
+    ],
+    "security_context_hash": "432737ce8d7f615b24ed932d2fe2e117850a70d0ba597f3321af5672ab8fa459",
+    "sequence": 1,
+    "trust_state_hash": "sha256:trust",
+    "view": 0
+   },
+   "commit_qc": {
+    "bundle": {
+     "aggregate_signature": null,
+     "aggregation_algorithm": "ed25519-individual",
+     "algorithm_version": 1,
+     "bundle_hash": "9f8cfd847fdb002dc06d3e179c5ef0ecfb6b6fc332343fc0c5a2ea18703b1c8c",
+     "individual_signatures": {
+      "soak72-node-1": {
+       "cluster_id": "cain42-soak72-a80878f",
+       "engine_version": "33.4-production-hardened",
+       "epoch": 1,
+       "msg_type": "PREPARE",
+       "nonce": "9bf519ebf8c94924b1d9ce6b505a3310",
+       "payload": {
+        "pre_prepare": {
+         "cluster_id": "cain42-soak72-a80878f",
+         "engine_version": "33.4-production-hardened",
+         "epoch": 1,
+         "msg_type": "PRE_PREPARE",
+         "nonce": "0ee59024cfe8432cb79d7c414e06e50b",
+         "payload": {
+          "client_id": "agent:soak-operator",
+          "operation": {
+           "action": "kv_write",
+           "binding": {
+            "action_hash": "c02f1a7f837444fde56651c53379ce40663172f1d4734798a9eb4aad1419fc64",
+            "authorization_scope": "kv_write:soak/",
+            "expires_at": 1795910129.563
+           },
+           "data": {
+            "n": 0
+           },
+           "resource": "soak/checkpoint-0",
+           "security_context": {
+            "agent_identity": "sha256:soak-agent",
+            "attestation": "sha256:soak-attest",
+            "authorization_scope": "kv_write:soak/",
+            "configuration": "soak",
+            "epoch": "1",
+            "policy": "sha256:soak-policy",
+            "risk_state": "sha256:risk",
+            "trajectory_state": "sha256:traj",
+            "trust_state": "sha256:trust"
+           }
+          },
+          "request_id": "ckpt-0-0",
+          "requested_authority": "standard"
+         },
+         "public_key_b64": "RYg5RwMy4+txna9Cl0znEFU3yFbrwrckLAkGl251MsY=",
+         "request_digest": "a83644df95275ba8c332afe91583a5471d23f013b7f6f04e1f08cb40e922a97f",
+         "sender_id": "soak72-node-1",
+         "sequence": 1,
+         "signature_b64": "qoXXz/JFd+UF34iqHWVjoOBomGGcEFM8E9YAKcPe9MkxHu39kEDf+QTgfOxwEoJkxTwTibNVybaIinL+XFXSAw==",
+         "timestamp": 1795909229.5971897,
+         "view": 0
+        }
+       },
+       "public_key_b64": "RYg5RwMy4+txna9Cl0znEFU3yFbrwrckLAkGl251MsY=",
+       "request_digest": "a83644df95275ba8c332afe91583a5471d23f013b7f6f04e1f08cb40e922a97f",
+       "sender_id": "soak72-node-1",
+       "sequence": 1,
+       "signature_b64": "q3WW0+czlgWOE4n5IyIyDDAB2oNbuaZnt7kpmE6VHax3XlqGtxaGfHkt24d2UHP++mXJfRQEI12U9YfrVykKDw==",
+       "timestamp": 1795909229.6090767,
+       "view": 0
+      },
+      "soak72-node-2": {
+       "cluster_id": "cain42-soak72-a80878f",
+       "engine_version": "33.4-production-hardened",
+       "epoch": 1,
+       "msg_type": "PREPARE",
+       "nonce": "35aae225106b4cabb39571136a7a0c29",
+       "payload": {
+        "pre_prepare": {
+         "cluster_id": "cain42-soak72-a80878f",
+         "engine_version": "33.4-production-hardened",
+         "epoch": 1,
+         "msg_type": "PRE_PREPARE",
+         "nonce": "0ee59024cfe8432cb79d7c414e06e50b",
+         "payload": {
+          "client_id": "agent:soak-operator",
+          "operation": {
+           "action": "kv_write",
+           "binding": {
+            "action_hash": "c02f1a7f837444fde56651c53379ce40663172f1d4734798a9eb4aad1419fc64",
+            "authorization_scope": "kv_write:soak/",
+            "expires_at": 1795910129.563
+           },
+           "data": {
+            "n": 0
+           },
+           "resource": "soak/checkpoint-0",
+           "security_context": {
+            "agent_identity": "sha256:soak-agent",
+            "attestation": "sha256:soak-attest",
+            "authorization_scope": "kv_write:soak/",
+            "configuration": "soak",
+            "epoch": "1",
+            "policy": "sha256:soak-policy",
+            "risk_state": "sha256:risk",
+            "trajectory_state": "sha256:traj",
+            "trust_state": "sha256:trust"
+           }
+          },
+          "request_id": "ckpt-0-0",
+          "requested_authority": "standard"
+         },
+         "public_key_b64": "RYg5RwMy4+txna9Cl0znEFU3yFbrwrckLAkGl251MsY=",
+         "request_digest": "a83644df95275ba8c332afe91583a5471d23f013b7f6f04e1f08cb40e922a97f",
+         "sender_id": "soak72-node-1",
+         "sequence": 1,
+         "signature_b64": "qoXXz/JFd+UF34iqHWVjoOBomGGcEFM8E9YAKcPe9MkxHu39kEDf+QTgfOxwEoJkxTwTibNVybaIinL+XFXSAw==",
+         "timestamp": 1795909229.5971897,
+         "view": 0
+        },
+        "pre_prepare_digest": "ca1aba4b94e0e72f3d629c1649d184c31ea5ff8ce1cf024c445982691a8eda83"
+       },
+       "public_key_b64": "YsRPUMb9hL6YFcQdbxcB8523O9Q+4c4QWgPR8spff0k=",
+       "request_digest": "a83644df95275ba8c332afe91583a5471d23f013b7f6f04e1f08cb40e922a97f",
+       "sender_id": "soak72-node-2",
+       "sequence": 1,
+       "signature_b64": "6OfPd/nBtUDSZ9TCbiNglFTl8VMUSmEgAbKE8AA61iuK5RKjhz7UHzJxD8VRIHKAROwGKcEvp9H7cxR+o+trAw==",
+       "timestamp": 1795909229.666881,
+       "view": 0
+      },
+      "soak72-node-3": {
+       "cluster_id": "cain42-soak72-a80878f",
+       "engine_version": "33.4-production-hardened",
+       "epoch": 1,
+       "msg_type": "PREPARE",
+       "nonce": "a7389d7518f546a7aaa630842a8148fb",
+       "payload": {
+        "pre_prepare": {
+         "cluster_id": "cain42-soak72-a80878f",
+         "engine_version": "33.4-production-hardened",
+         "epoch": 1,
+         "msg_type": "PRE_PREPARE",
+         "nonce": "0ee59024cfe8432cb79d7c414e06e50b",
+         "payload": {
+          "client_id": "agent:soak-operator",
+          "operation": {
+           "action": "kv_write",
+           "binding": {
+            "action_hash": "c02f1a7f837444fde56651c53379ce40663172f1d4734798a9eb4aad1419fc64",
+            "authorization_scope": "kv_write:soak/",
+            "expires_at": 1795910129.563
+           },
+           "data": {
+            "n": 0
+           },
+           "resource": "soak/checkpoint-0",
+           "security_context": {
+            "agent_identity": "sha256:soak-agent",
+            "attestation": "sha256:soak-attest",
+            "authorization_scope": "kv_write:soak/",
+            "configuration": "soak",
+            "epoch": "1",
+            "policy": "sha256:soak-policy",
+            "risk_state": "sha256:risk",
+            "trajectory_state": "sha256:traj",
+            "trust_state": "sha256:trust"
+           }
+          },
+          "request_id": "ckpt-0-0",
+          "requested_authority": "standard"
+         },
+         "public_key_b64": "RYg5RwMy4+txna9Cl0znEFU3yFbrwrckLAkGl251MsY=",
+         "request_digest": "a83644df95275ba8c332afe91583a5471d23f013b7f6f04e1f08cb40e922a97f",
+         "sender_id": "soak72-node-1",
+         "sequence": 1,
+         "signature_b64": "qoXXz/JFd+UF34iqHWVjoOBomGGcEFM8E9YAKcPe9MkxHu39kEDf+QTgfOxwEoJkxTwTibNVybaIinL+XFXSAw==",
+         "timestamp": 1795909229.5971897,
+         "view": 0
+        },
+        "pre_prepare_digest": "ca1aba4b94e0e72f3d629c1649d184c31ea5ff8ce1cf024c445982691a8eda83"
+       },
+       "public_key_b64": "QjG7P6uaV9fI63aolvF0hI6lcoZuG0zGoFI2Sc0t6RQ=",
+       "request_digest": "a83644df95275ba8c332afe91583a5471d23f013b7f6f04e1f08cb40e922a97f",
+       "sender_id": "soak72-node-3",
+       "sequence": 1,
+       "signature_b64": "zuN6woAa5CKXPP2CXwwjCpnOPuukKGyeexBOMPmYO+aPcl+lRXNea/rEuKGcUq1u+nTzjcTbe9t3aO4J+ksYDA==",
+       "timestamp": 1795909229.6918678,
+       "view": 0
+      },
+      "soak72-node-4": {
+       "cluster_id": "cain42-soak72-a80878f",
+       "engine_version": "33.4-production-hardened",
+       "epoch": 1,
+       "msg_type": "PREPARE",
+       "nonce": "f26b3e9c2f104a63ad37ed6fedfdd049",
+       "payload": {
+        "pre_prepare": {
+         "cluster_id": "cain42-soak72-a80878f",
+         "engine_version": "33.4-production-hardened",
+         "epoch": 1,
+         "msg_type": "PRE_PREPARE",
+         "nonce": "0ee59024cfe8432cb79d7c414e06e50b",
+         "payload": {
+          "client_id": "agent:soak-operator",
+          "operation": {
+           "action": "kv_write",
+           "binding": {
+            "action_hash": "c02f1a7f837444fde56651c53379ce40663172f1d4734798a9eb4aad1419fc64",
+            "authorization_scope": "kv_write:soak/",
+            "expires_at": 1795910129.563
+           },
+           "data": {
+            "n": 0
+           },
+           "resource": "soak/checkpoint-0",
+           "security_context": {
+            "agent_identity": "sha256:soak-agent",
+            "attestation": "sha256:soak-attest",
+            "authorization_scope": "kv_write:soak/",
+            "configuration": "soak",
+            "epoch": "1",
+            "policy": "sha256:soak-policy",
+            "risk_state": "sha256:risk",
+            "trajectory_state": "sha256:traj",
+            "trust_state": "sha256:trust"
+           }
+          },
+          "request_id": "ckpt-0-0",
+          "requested_authority": "standard"
+         },
+         "public_key_b64": "RYg5RwMy4+txna9Cl0znEFU3yFbrwrckLAkGl251MsY=",
+         "request_digest": "a83644df95275ba8c332afe91583a5471d23f013b7f6f04e1f08cb40e922a97f",
+         "sender_id": "soak72-node-1",
+         "sequence": 1,
+         "signature_b64": "qoXXz/JFd+UF34iqHWVjoOBomGGcEFM8E9YAKcPe9MkxHu39kEDf+QTgfOxwEoJkxTwTibNVybaIinL+XFXSAw==",
+         "timestamp": 1795909229.5971897,
+         "view": 0
+        },
+        "pre_prepare_digest": "ca1aba4b94e0e72f3d629c1649d184c31ea5ff8ce1cf024c445982691a8eda83"
+       },
+       "public_key_b64": "6MVJu3t92ieFbaP1eLyMdkuiogiAt4KE/MUrLFkkgkE=",
+       "request_digest": "a83644df95275ba8c332afe91583a5471d23f013b7f6f04e1f08cb40e922a97f",
+       "sender_id": "soak72-node-4",
+       "sequence": 1,
+       "signature_b64": "k+7QJfjilRWkKhv1uzC1Bz8zg6FrOSVoqmv9HH71oPFXXTzjeO9mhUvsnDxESxq1xcSDJUP2C+jOrNA9PhANBQ==",
+       "timestamp": 1795909229.6673677,
+       "view": 0
+      }
+     },
+     "signer_set": [
+      "soak72-node-1",
+      "soak72-node-2",
+      "soak72-node-3",
+      "soak72-node-4"
+     ]
+    },
+    "bundle_hash": "9f8cfd847fdb002dc06d3e179c5ef0ecfb6b6fc332343fc0c5a2ea18703b1c8c",
+    "certificate_hash": "08a97751782efa6961e7b1b85269db2ebdc66cd99b905027ae628325a20f4ce7",
+    "certificate_type": "FAST_COMMIT_QC",
+    "cluster_id": "cain42-soak72-a80878f",
+    "configuration_hash": "653f04f0dad8a3ed241a74c9c1c03b3c2d1f0db8050d7951e9d283ae64898fc3",
+    "decision_hash": "5d59fb45cbd34adb7377eadc26e41a0ead29c9127ccdfd2f343df4d235e31998",
+    "epoch": 1,
+    "leader_proposal": {
+     "cluster_id": "cain42-soak72-a80878f",
+     "engine_version": "33.4-production-hardened",
+     "epoch": 1,
+     "msg_type": "PRE_PREPARE",
+     "nonce": "0ee59024cfe8432cb79d7c414e06e50b",
+     "payload": {
+      "client_id": "agent:soak-operator",
+      "operation": {
+       "action": "kv_write",
+       "binding": {
+        "action_hash": "c02f1a7f837444fde56651c53379ce40663172f1d4734798a9eb4aad1419fc64",
+        "authorization_scope": "kv_write:soak/",
+        "expires_at": 1795910129.563
+       },
+       "data": {
+        "n": 0
+       },
+       "resource": "soak/checkpoint-0",
+       "security_context": {
+        "agent_identity": "sha256:soak-agent",
+        "attestation": "sha256:soak-attest",
+        "authorization_scope": "kv_write:soak/",
+        "configuration": "soak",
+        "epoch": "1",
+        "policy": "sha256:soak-policy",
+        "risk_state": "sha256:risk",
+        "trajectory_state": "sha256:traj",
+        "trust_state": "sha256:trust"
+       }
+      },
+      "request_id": "ckpt-0-0",
+      "requested_authority": "standard"
+     },
+     "public_key_b64": "RYg5RwMy4+txna9Cl0znEFU3yFbrwrckLAkGl251MsY=",
+     "request_digest": "a83644df95275ba8c332afe91583a5471d23f013b7f6f04e1f08cb40e922a97f",
+     "sender_id": "soak72-node-1",
+     "sequence": 1,
+     "signature_b64": "qoXXz/JFd+UF34iqHWVjoOBomGGcEFM8E9YAKcPe9MkxHu39kEDf+QTgfOxwEoJkxTwTibNVybaIinL+XFXSAw==",
+     "timestamp": 1795909229.5971897,
+     "view": 0
+    },
+    "leader_proposal_digest": "ca1aba4b94e0e72f3d629c1649d184c31ea5ff8ce1cf024c445982691a8eda83",
+    "parent_decision_hash": "3ebcf75a88bbe89c7402d0e7c7a0f439c0d852b1c567aba8719541a683b2f24d",
+    "proposal_digest": "a83644df95275ba8c332afe91583a5471d23f013b7f6f04e1f08cb40e922a97f",
+    "quorum": 4,
+    "quorum_policy": {
+     "f": 1,
+     "n": 4,
+     "quorum": 3,
+     "rule": "ceil((N+f+1)/2)"
+    },
+    "quorum_policy_hash": "13d05661a0b1d519909ca36ee4c21be59adc1384a0a7da6d906dc5248e86130c",
+    "sequence": 1,
+    "signer_set": [
+     "soak72-node-1",
+     "soak72-node-2",
+     "soak72-node-3",
+     "soak72-node-4"
+    ],
+    "view": 0
+   },
+   "issuer_signature_b64": "za8LNfTT6EJjB2Iye6kX987aka2a4c6sT2Bzmd1Av0H6cOXmJaHdin/qhukLfF5as4vq2QnCJPaRUTKL8XQtAA==",
+   "request": {
+    "client_id": "agent:soak-operator",
+    "operation": {
+     "action": "kv_write",
+     "binding": {
+      "action_hash": "c02f1a7f837444fde56651c53379ce40663172f1d4734798a9eb4aad1419fc64",
+      "authorization_scope": "kv_write:soak/",
+      "expires_at": 1795910129.563
+     },
+     "data": {
+      "n": 0
+     },
+     "resource": "soak/checkpoint-0",
+     "security_context": {
+      "agent_identity": "sha256:soak-agent",
+      "attestation": "sha256:soak-attest",
+      "authorization_scope": "kv_write:soak/",
+      "configuration": "soak",
+      "epoch": "1",
+      "policy": "sha256:soak-policy",
+      "risk_state": "sha256:risk",
+      "trajectory_state": "sha256:traj",
+      "trust_state": "sha256:trust"
+     }
+    },
+    "request_id": "ckpt-0-0"
+   }
+  },
+  "replay": {
+   "actor": "agent:soak-operator",
+   "authorized_action_hash": "c02f1a7f837444fde56651c53379ce40663172f1d4734798a9eb4aad1419fc64",
+   "certificate_id": "bff6deeeb16f234aeed684658126d408dfa3359e202f70fb5575eec8b75e9580",
+   "chain_head_after": "b3390229f89bffa44892c096e853fd1e89e5b65c3d0a29b7047579c6de6df3d9",
+   "code": "AUTHORIZATION_REPLAY",
+   "decided_at": 1795909230.006,
+   "decision": "DENY",
+   "detail": "authorization already used (proof 5e41330708da12db)",
+   "domain": "CAIN42/MCPGATE/DENIAL/v1",
+   "executed_action_hash": "c02f1a7f837444fde56651c53379ce40663172f1d4734798a9eb4aad1419fc64",
+   "gate_id": "mcpgate-soak72",
+   "gate_public_key_b64": "Ab4UT+OMe+HvzJxiAMREkHa2Jbjk6vrjZBw7lspewSk=",
+   "gate_signature_b64": "YKVeryA14XhN1LsPsFweKIwzvV86R3BWiFT9a0xpAWEep+TezeL51L5RE6SQrECZ9I2C7t8QEp6bq9kPv6QhAg==",
+   "proof_hash": "e451ac351602b2c5d33402bd99289fcff4825dd2203b7bc4ea97205e40765ca9",
+   "tenant": "soak",
+   "tool": "kv_write"
+  }
+ },
+ "evidence_root_signature_b64": "lH9nzfqIVLc7Kj+5x1/G33FKHKW1MCnAZDHR9n+gc4lsxf8/af68tB2rkYMeS9Ir03IqBV+KZM0Vyf3AynWkBg==",
+ "final": false,
+ "gate_public_key_b64": "Ab4UT+OMe+HvzJxiAMREkHa2Jbjk6vrjZBw7lspewSk=",
+ "node_down_now": null,
+ "nodes": {
+  "soak72-node-1": {
+   "application_state_hash": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+   "commit_index": 0,
+   "configuration_hash": "653f04f0dad8a3ed241a74c9c1c03b3c2d1f0db8050d7951e9d283ae64898fc3",
+   "fast_commits": 0,
+   "health_state": "HEALTHY",
+   "primary_node_id": "soak72-node-1",
+   "view": 0
+  },
+  "soak72-node-2": {
+   "application_state_hash": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+   "commit_index": 0,
+   "configuration_hash": "653f04f0dad8a3ed241a74c9c1c03b3c2d1f0db8050d7951e9d283ae64898fc3",
+   "fast_commits": 0,
+   "health_state": "HEALTHY",
+   "primary_node_id": "soak72-node-1",
+   "view": 0
+  },
+  "soak72-node-3": {
+   "application_state_hash": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+   "commit_index": 0,
+   "configuration_hash": "653f04f0dad8a3ed241a74c9c1c03b3c2d1f0db8050d7951e9d283ae64898fc3",
+   "fast_commits": 0,
+   "health_state": "HEALTHY",
+   "primary_node_id": "soak72-node-1",
+   "view": 0
+  },
+  "soak72-node-4": {
+   "application_state_hash": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+   "commit_index": 0,
+   "configuration_hash": "653f04f0dad8a3ed241a74c9c1c03b3c2d1f0db8050d7951e9d283ae64898fc3",
+   "fast_commits": 0,
+   "health_state": "HEALTHY",
+   "primary_node_id": "soak72-node-1",
+   "view": 0
+  }
+ },
+ "planned_hours": 72.0,
+ "previous_checkpoint_hash": "1a669d69559415e1555b9cce517e7e44d40bd2be732f5766a3b8c9ca4da84fc9",
+ "source_commitment": {
+  "git_commit": "a80878fbc76414e52cfd9c1fe0571cd5f83f54b1",
+  "image_id": "sha256:3f640ac5cbd567eb034746adf626ae79003562cce8dec9f7a71a446058a0bd8c"
+ },
+ "window_certificates": {
+  "soak72-node-1": [],
+  "soak72-node-2": []
+ }
+}

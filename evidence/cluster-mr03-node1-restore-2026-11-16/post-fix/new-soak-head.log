@@ -1,0 +1,2 @@
+2026-11-16T11:48:09Z soak start on cain-mr-03: 48.0 h, fault every 1200.0 s, publish every 3600.0 s, run 1794829664-202bd8fe
+2026-11-16T11:48:16Z published checkpoint-0000.json height=11500 counters={'requests': 0, 'allow': 0, 'deny': 0, 'errors': 0, 'dag_submits': 0, 'faults': 0, 'restarts': 0, 'checks': 0, 'divergences': 0, 'anomalies': 0, 'checkpoints': 1, 'view_changes_seen': 0, 'cached_replies': 0, 'fault_command_failures': 0, 'check_errors': 0}

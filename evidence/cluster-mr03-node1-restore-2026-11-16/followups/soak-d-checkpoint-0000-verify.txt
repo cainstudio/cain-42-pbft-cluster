@@ -1,0 +1,4 @@
+VALID    checkpoint-0000.json  t=   0.01 h  height  11685  48 certificates verified
+
+counters: {'allow': 0, 'anomalies': 0, 'cached_replies': 0, 'check_errors': 0, 'check_errors_expected': 0, 'checkpoints': 0, 'checks': 0, 'dag_submits': 0, 'deny': 0, 'divergences': 0, 'errors': 0, 'fault_command_failures': 0, 'faults': 0, 'max_unexpected_check_streak': 0, 'requests': 0, 'restarts': 0, 'unexpected_check_errors': 0, 'view_changes_seen': 0}
+VERDICT: RUNNING (0.01 of 48.0 h, all checkpoints valid so far)

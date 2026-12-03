@@ -1,0 +1,31 @@
+{
+ "checkpoints": [
+  "checkpoint-0000.json",
+  "checkpoint-0001.json",
+  "checkpoint-0002.json",
+  "checkpoint-0003.json",
+  "checkpoint-0004.json",
+  "checkpoint-0005.json",
+  "checkpoint-0006.json",
+  "checkpoint-0007.json",
+  "checkpoint-0008.json",
+  "checkpoint-0009.json",
+  "checkpoint-0010.json",
+  "checkpoint-0011.json",
+  "checkpoint-0012.json",
+  "checkpoint-0013.json",
+  "checkpoint-0014.json",
+  "checkpoint-0015.json",
+  "checkpoint-0016.json",
+  "checkpoint-0017.json",
+  "checkpoint-0018.json"
+ ],
+ "cluster_id": "cain-mr-03",
+ "evidence_root_public_key_b64": "t1I4vBpOasgbBSWYTN2g7xL1En7qZ6lhgbt6n2OpeG8=",
+ "fast_path": false,
+ "final": false,
+ "latest_checkpoint_hash": "00332250ac0a25496aac07cd83cab0b539f3c58e4889e4cd781d8568394951b5",
+ "planned_hours": 48.0,
+ "soak": "soak-multiregion-48h-2026-11-26",
+ "started_at": "2026-11-26T12:08:19Z"
+}

@@ -1,0 +1,200 @@
+INFO:     10.88.0.3:40602 - "POST /api/v1/cluster/pbft/message HTTP/1.1" 200 OK
+INFO:     10.88.0.2:40046 - "POST /api/v1/cluster/pbft/message HTTP/1.1" 200 OK
+INFO:     10.88.0.4:53036 - "GET /api/v1/proof/health HTTP/1.1" 200 OK
+INFO:     10.88.0.3:45746 - "GET /api/v1/proof/health HTTP/1.1" 200 OK
+INFO:     10.88.0.4:39940 - "POST /api/v1/cluster/pbft/attest-qc HTTP/1.1" 200 OK
+INFO:     10.88.0.1:39288 - "GET /api/v1/cluster/pbft/status HTTP/1.1" 200 OK
+INFO:     10.88.0.4:53036 - "POST /api/v1/cluster/gossip HTTP/1.1" 403 Forbidden
+INFO:     10.88.0.1:39298 - "GET /api/v1/cluster/pbft/status HTTP/1.1" 200 OK
+HTTP Request: GET http://10.88.0.2:29812/api/v1/proof/health "HTTP/1.1 200 OK"
+HTTP Request: GET http://10.88.0.3:29813/api/v1/proof/health "HTTP/1.1 200 OK"
+HTTP Request: GET http://10.88.0.4:29814/api/v1/proof/health "HTTP/1.1 200 OK"
+HTTP Request: POST http://10.88.0.2:29812/api/v1/cluster/gossip "HTTP/1.1 403 Forbidden"
+INFO:     10.88.0.2:47792 - "GET /api/v1/proof/health HTTP/1.1" 200 OK
+INFO:     10.88.0.4:53036 - "GET /api/v1/proof/health HTTP/1.1" 200 OK
+INFO:     10.88.0.3:45746 - "GET /api/v1/proof/health HTTP/1.1" 200 OK
+INFO:     10.88.0.2:47792 - "POST /api/v1/cluster/gossip HTTP/1.1" 403 Forbidden
+INFO:     10.88.0.3:45746 - "POST /api/v1/cluster/gossip HTTP/1.1" 403 Forbidden
+HTTP Request: GET http://10.88.0.2:29812/api/v1/proof/health "HTTP/1.1 200 OK"
+HTTP Request: GET http://10.88.0.3:29813/api/v1/proof/health "HTTP/1.1 200 OK"
+HTTP Request: GET http://10.88.0.4:29814/api/v1/proof/health "HTTP/1.1 200 OK"
+INFO:     10.88.0.3:60658 - "GET /api/v1/cluster/pbft/status HTTP/1.1" 200 OK
+INFO:     10.88.0.2:47792 - "GET /api/v1/proof/health HTTP/1.1" 200 OK
+INFO:     10.88.0.4:53036 - "GET /api/v1/proof/health HTTP/1.1" 200 OK
+INFO:     10.88.0.3:45746 - "GET /api/v1/proof/health HTTP/1.1" 200 OK
+INFO:     10.88.0.4:53036 - "POST /api/v1/cluster/gossip HTTP/1.1" 403 Forbidden
+HTTP Request: GET http://10.88.0.2:29812/api/v1/proof/health "HTTP/1.1 200 OK"
+HTTP Request: GET http://10.88.0.3:29813/api/v1/proof/health "HTTP/1.1 200 OK"
+HTTP Request: GET http://10.88.0.4:29814/api/v1/proof/health "HTTP/1.1 200 OK"
+INFO:     10.88.0.2:47792 - "GET /api/v1/proof/health HTTP/1.1" 200 OK
+INFO:     10.88.0.4:53036 - "GET /api/v1/proof/health HTTP/1.1" 200 OK
+INFO:     10.88.0.3:45746 - "GET /api/v1/proof/health HTTP/1.1" 200 OK
+HTTP Request: POST http://10.88.0.2:29812/api/v1/cluster/gossip "HTTP/1.1 403 Forbidden"
+HTTP Request: POST http://10.88.0.3:29813/api/v1/cluster/pbft/message "HTTP/1.1 200 OK"
+INFO:     10.88.0.4:44894 - "POST /api/v1/cluster/pbft/message HTTP/1.1" 200 OK
+INFO:     10.88.0.2:57744 - "POST /api/v1/cluster/pbft/message HTTP/1.1" 200 OK
+HTTP Request: POST http://10.88.0.2:29812/api/v1/cluster/pbft/message "HTTP/1.1 200 OK"
+HTTP Request: POST http://10.88.0.3:29813/api/v1/cluster/pbft/message "HTTP/1.1 200 OK"
+✅ [PBFT COMMIT & EXEC] Node=cain-mr3-node-1, Seq=11245, View=59, StateRoot=92a277f76fe9...
+HTTP Request: POST http://10.88.0.4:29814/api/v1/cluster/pbft/message "HTTP/1.1 200 OK"
+HTTP Request: GET http://10.88.0.2:29812/api/v1/cluster/pbft/status "HTTP/1.1 200 OK"
+INFO:     10.88.0.3:60674 - "POST /api/v1/cluster/pbft/message HTTP/1.1" 200 OK
+INFO:     10.88.0.3:43634 - "POST /api/v1/cluster/pbft/message HTTP/1.1" 200 OK
+INFO:     10.88.0.4:44904 - "POST /api/v1/cluster/pbft/message HTTP/1.1" 200 OK
+INFO:     10.88.0.2:57748 - "POST /api/v1/cluster/pbft/message HTTP/1.1" 200 OK
+INFO:     10.88.0.4:44894 - "POST /api/v1/cluster/pbft/attest-qc HTTP/1.1" 200 OK
+HTTP Request: GET http://10.88.0.3:29813/api/v1/cluster/pbft/status "HTTP/1.1 200 OK"
+HTTP Request: GET http://10.88.0.2:29812/api/v1/proof/health "HTTP/1.1 200 OK"
+HTTP Request: GET http://10.88.0.3:29813/api/v1/proof/health "HTTP/1.1 200 OK"
+HTTP Request: GET http://10.88.0.4:29814/api/v1/cluster/pbft/status "HTTP/1.1 200 OK"
+HTTP Request: GET http://10.88.0.4:29814/api/v1/proof/health "HTTP/1.1 200 OK"
+INFO:     10.88.0.1:37538 - "GET /api/v1/cluster/pbft/status HTTP/1.1" 200 OK
+INFO:     10.88.0.3:45746 - "POST /api/v1/cluster/gossip HTTP/1.1" 403 Forbidden
+INFO:     10.88.0.2:47792 - "POST /api/v1/cluster/gossip HTTP/1.1" 403 Forbidden
+INFO:     10.88.0.1:37546 - "GET /api/v1/proof/health HTTP/1.1" 200 OK
+INFO:     10.88.0.2:47792 - "GET /api/v1/proof/health HTTP/1.1" 200 OK
+INFO:     10.88.0.4:53036 - "GET /api/v1/proof/health HTTP/1.1" 200 OK
+INFO:     10.88.0.3:45746 - "GET /api/v1/proof/health HTTP/1.1" 200 OK
+INFO:     10.88.0.4:44894 - "GET /api/v1/cluster/pbft/status HTTP/1.1" 200 OK
+HTTP Request: GET http://10.88.0.2:29812/api/v1/proof/health "HTTP/1.1 200 OK"
+HTTP Request: GET http://10.88.0.3:29813/api/v1/proof/health "HTTP/1.1 200 OK"
+HTTP Request: GET http://10.88.0.4:29814/api/v1/proof/health "HTTP/1.1 200 OK"
+INFO:     10.88.0.4:53036 - "POST /api/v1/cluster/gossip HTTP/1.1" 403 Forbidden
+INFO:     10.88.0.2:47792 - "GET /api/v1/proof/health HTTP/1.1" 200 OK
+INFO:     10.88.0.4:53036 - "GET /api/v1/proof/health HTTP/1.1" 200 OK
+INFO:     10.88.0.3:45746 - "GET /api/v1/proof/health HTTP/1.1" 200 OK
+HTTP Request: GET http://10.88.0.2:29812/api/v1/proof/health "HTTP/1.1 200 OK"
+HTTP Request: GET http://10.88.0.3:29813/api/v1/proof/health "HTTP/1.1 200 OK"
+HTTP Request: GET http://10.88.0.4:29814/api/v1/proof/health "HTTP/1.1 200 OK"
+HTTP Request: POST http://10.88.0.2:29812/api/v1/cluster/gossip "HTTP/1.1 403 Forbidden"
+INFO:     10.88.0.3:45746 - "POST /api/v1/cluster/gossip HTTP/1.1" 403 Forbidden
+INFO:     10.88.0.2:47792 - "POST /api/v1/cluster/gossip HTTP/1.1" 403 Forbidden
+INFO:     10.88.0.2:43128 - "GET /api/v1/proof/health HTTP/1.1" 200 OK
+INFO:     10.88.0.4:53036 - "GET /api/v1/proof/health HTTP/1.1" 200 OK
+INFO:     10.88.0.3:45746 - "GET /api/v1/proof/health HTTP/1.1" 200 OK
+HTTP Request: GET http://10.88.0.2:29812/api/v1/proof/health "HTTP/1.1 200 OK"
+HTTP Request: GET http://10.88.0.3:29813/api/v1/proof/health "HTTP/1.1 200 OK"
+HTTP Request: GET http://10.88.0.4:29814/api/v1/proof/health "HTTP/1.1 200 OK"
+INFO:     10.88.0.4:33978 - "POST /api/v1/cluster/pbft/message HTTP/1.1" 200 OK
+INFO:     10.88.0.2:43132 - "POST /api/v1/cluster/pbft/message HTTP/1.1" 200 OK
+INFO:     10.88.0.3:43646 - "POST /api/v1/cluster/pbft/message HTTP/1.1" 200 OK
+INFO:     10.88.0.3:43654 - "POST /api/v1/cluster/pbft/message HTTP/1.1" 200 OK
+HTTP Request: POST http://10.88.0.2:29812/api/v1/cluster/pbft/message "HTTP/1.1 200 OK"
+✅ [PBFT COMMIT & EXEC] Node=cain-mr3-node-1, Seq=11246, View=59, StateRoot=0d4eaa36c3a9...
+HTTP Request: POST http://10.88.0.3:29813/api/v1/cluster/pbft/message "HTTP/1.1 200 OK"
+HTTP Request: POST http://10.88.0.3:29813/api/v1/cluster/pbft/message "HTTP/1.1 200 OK"
+HTTP Request: POST http://10.88.0.4:29814/api/v1/cluster/pbft/message "HTTP/1.1 200 OK"
+INFO:     10.88.0.4:33980 - "POST /api/v1/cluster/pbft/message HTTP/1.1" 200 OK
+INFO:     10.88.0.2:43134 - "POST /api/v1/cluster/pbft/message HTTP/1.1" 200 OK
+INFO:     10.88.0.4:33978 - "POST /api/v1/cluster/pbft/attest-qc HTTP/1.1" 200 OK
+INFO:     10.88.0.2:43132 - "GET /api/v1/cluster/pbft/status HTTP/1.1" 200 OK
+INFO:     10.88.0.2:47792 - "GET /api/v1/proof/health HTTP/1.1" 200 OK
+INFO:     10.88.0.4:53036 - "GET /api/v1/proof/health HTTP/1.1" 200 OK
+INFO:     10.88.0.4:53036 - "POST /api/v1/cluster/gossip HTTP/1.1" 403 Forbidden
+INFO:     10.88.0.3:45746 - "GET /api/v1/proof/health HTTP/1.1" 200 OK
+CAIN Subdomains router failed to load: No module named 'z3'
+CAIN-42 ecosystem pages failed to load: f-string expression part cannot include a backslash (cain_api_pages.py, line 209)
+CAIN-42 Authoritative Control Plane router failed to load: No module named 'cain45'
+KEYSTONE demo router failed to load: No module named 'keystone'
+MCPGate KEYSTONE demo router failed to load: No module named 'keystone'
+VeriCoding KEYSTONE demo router failed to load: No module named 'keystone'
+MCP-Attestor demo router failed to load: No module named 'mcp_attestor'
+OpenClaw KEYSTONE demo router failed to load: No module named 'keystone'
+SWARM KEYSTONE demo router failed to load: No module named 'keystone'
+VIBEGUARD KEYSTONE demo router failed to load: No module named 'keystone'
+MEMGUARD KEYSTONE demo router failed to load: No module named 'keystone'
+SURFGUARD KEYSTONE demo router failed to load: No module named 'keystone'
+ACTUARY KEYSTONE router failed to load: No module named 'keystone'
+CODEGUARD KEYSTONE router failed to load: No module named 'keystone'
+KEYSTONE CI router failed to load: No module named 'keystone'
+BROKER KEYSTONE router failed to load: No module named 'keystone'
+APPROVAL KEYSTONE router failed to load: No module named 'keystone'
+SPEND GOVERNOR KEYSTONE router failed to load: No module named 'keystone'
+FLIGHT RECORDER KEYSTONE router failed to load: No module named 'keystone'
+AGENT-CI KEYSTONE router failed to load: No module named 'keystone'
+REDTEAM KEYSTONE router failed to load: No module named 'keystone'
+Quorum-QaaS router failed to load: No module named 'verify_pbft_qc_bundle'
+CLAWX Marketplace Skill Sandboxing router failed to load: No module named 'cain45'
+CAIN Memory Authority Firewall router failed to load: No module named 'cain45'
+CAIN Swarm Collusion Defense router failed to load: No module named 'cain45'
+CAIN Unified Trio Platform router failed to load: No module named 'cain45'
+CAIN CONTINUUM hosted governance pipeline not installed: No module named 'cain45'
+Carve-out guard stack NOT installed on /mcp: No module named 'cain45'
+CAIN CONTINUUM hosted verification service registered (/fabric/continuum/verify)
+CAIN IRONCLAD effect assurance registered (/fabric/ironclad)
+CAIN ARGUS continuous assurance registered (/fabric/argus)
+CAIN ATLAS autonomous trust federation registered (/fabric/atlas)
+CAIN HERMES governance fabric registered (/fabric/hermes)
+CAIN VIGIL autonomy viability fabric registered (/fabric/vigil)
+CAIN CRUCIBLE control validation fabric registered (/fabric/crucible)
+CAIN ORACLE predictive assurance fabric registered (/fabric/oracle)
+fabric_control_plane wired and router mounted at /fabric/* (99 routes)
+workspaces router mounted at /workspaces
+SSO/SCIM mounted at /fabric/sso, /sso, /scim/v2
+credential broker mounted at /fabric/broker
+policy_ops mounted at /fabric/policy, agentops mounted at /agentops
+Identity engine not available - identity checks disabled
+CAIN Memory router registered with 22 routes at /fabric/memory/*
+Skills database initialized
+CAIN Skills router registered with 20 routes at /fabric/skills/*
+CAIN Guard database initialized
+CAIN Guard router registered with 10 routes at /fabric/guard/*
+CAIN Eval database initialized
+CAIN Eval router registered with 7 routes at /fabric/eval/*
+CAIN Context database initialized
+CAIN Context router registered with 8 routes at /fabric/context/*
+CAIN Planner router registered with 19 routes at /fabric/plans/*
+CAIN Observability router registered with 35 routes at /fabric/observability/*
+CAIN Compliance router registered with 35 routes at /fabric/compliance/*
+CAIN Drift router registered with 18 routes at /fabric/drift/*
+CAIN Impact router registered with 16 routes at /fabric/impact/*
+CAIN Sentinel router registered with 19 routes at /fabric/sentinel/*
+CAIN Resilience router registered with 20 routes at /fabric/resilience/*
+CAIN Conformance router registered with 13 routes at /fabric/conformance/*
+CAIN Attestation router registered with 18 routes at /fabric/deployment/attestation/*
+Mounted CAIN Conformance V4 router at /conformance/*
+CAIN 5 Observatory router registered with 8 routes at /observatory/*
+CAIN 5 Onboarding router registered with 3 routes (/protect, /build, /break)
+CAIN 5 Intelligence Gateway router registered with 8 routes at /api/*
+cain_adaptation_api not available: ModuleNotFoundError: No module named 'cain_trust_adaptation_13_kernel'
+Mounted cain_engineering_security_api (9 routes)
+Mounted cain_expert_chatbot_api (8 routes)
+cain_self_verification not available: AttributeError: module 'cain_self_verification' has no attribute 'router'
+Mounted security_context_api (26 routes)
+Mounted trust_graph_api (23 routes)
+Mounted CAIN Trust Kernel 4.0 router at /api/v4/kernel/*
+Mounted CAIN Cluster Distributed router at /api/v1/cluster/*
+Mounted CAIN 37 Evidence Fabric router (read-only) at /api/v1/evidence/*
+Mounted CAIN 38 Economic Evidence Fabric router (read-only) at /api/v1/economic-evidence/*
+Mounted CAIN 39 Escrow router (read-only) at /api/v1/escrow/*
+Mounted CAIN 40 Agent Organization router (read-only) at /api/v1/organizations/*
+Mounted CAIN 41 Universal Agent Proof router (read-only + public verify) at /api/v1/universal-proof/*
+Mounted CAIN 42 MCP/A2A Interop Evidence router (read-only) at /api/v1/interop-evidence/*
+CAIN Frontier Lab not available: No module named 'z3'
+CAIN Frontier Gate router not available: No module named 'z3'
+Frontier Phase 3 router not available: f-string expression part cannot include a backslash (ebpf_enforcer.py, line 166)
+Mounted CAIN-42 Break-Glass router (6 routes)
+Mounted CAIN 42 Public Evidence Fabric router
+Mounted CAIN Console router at /console/* (27 routes)
+Mounted model/tool registry at /registry/* (6 routes)
+Mounted benchmark runs at /benchmarks/* (6 routes)
+INFO:     Started server process [1]
+INFO:     Waiting for application startup.
+StreamableHTTP session manager started
+PBFT Engine cain-mr3-node-1 initialized (version 33.4-production-hardened): view=59, sequence=11246, replayed_wal=30
+CAIN Cluster gossip started for node: cain-mr3-node-1
+HTTP Request: GET http://10.88.0.2:29812/api/v1/cluster/pbft/status "HTTP/1.1 200 OK"
+HTTP Request: GET http://10.88.0.3:29813/api/v1/cluster/pbft/status "HTTP/1.1 200 OK"
+HTTP Request: GET http://10.88.0.4:29814/api/v1/cluster/pbft/status "HTTP/1.1 200 OK"
+HTTP Request: GET http://10.88.0.2:29812/api/v1/cluster/pbft/state-transfer?since_sequence=11246 "HTTP/1.1 200 OK"
+catch_up_from_peers: target=11262 commit_index=11262 applied=16 sources=[{'peer': 'cain-mr3-node-2', 'offered': 16, 'applied': 16, 'stopped_reason': None}]
+PBFT state-transfer catch-up on startup: {'caught_up': True, 'applied': 16, 'target_commit_index': 11262, 'commit_index': 11262, 'state_root': '129508d981f250531c04c9c0065d7ea2cf4dcdb24159f2f33650789d9a26e4a0', 'sources': [{'peer': 'cain-mr3-node-2', 'offered': 16, 'applied': 16, 'stopped_reason': None}], 'source_peer': 'cain-mr3-node-2', 'stopped_reason': None}
+✅ CAIN Distributed Cluster started: cain-mr3-node-1 in cain-mr-03
+CAIN Node cain-mr3-node-1 cluster runtime active
+INFO:     Application startup complete.
+ERROR:    [Errno 98] error while attempting to bind on address ('10.88.0.1', 29811): address already in use
+INFO:     Waiting for application shutdown.
+🛑 CAIN Distributed Cluster stopped: cain-mr3-node-1
+CAIN Node cain-mr3-node-1 cluster runtime stopped
+StreamableHTTP session manager shutting down
+INFO:     Application shutdown complete.

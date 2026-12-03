@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CAIN-42 Multi-Region Proof</title>
+<meta name="description" content="Every quorum certificate from a fault-injection run on the live CAIN-42 multi-region PBFT cluster (Atlanta, Los Angeles, Miami). Your browser re-verifies them.">
+<link rel="stylesheet" href="pbft-proof.css"></head><body><p id="october-2026-top100"><b>October 2026:</b> CAIN-42 now catalogs more than 8,000 products, services and monetizable mechanisms. The product focus is the <b>October 2026 Top 100</b>, ranked richest-first. <a href="/top100.html">See the Top 100 &rarr;</a></p><main>
+<nav><a href="/">home</a><a href="/changelog">changelog</a><a href="PBFT_QC_BUNDLE.json">bundle</a><a href="verify_pbft_qc_bundle.py.txt">QC verifier</a><a href="verify_multi_region_bundle.py.txt">multi-region verifier</a><a href="VERIFIER_OUTPUT.txt">recorded verifier output</a><a href="REPRODUCE.txt">REPRODUCE.txt</a></nav>
+<h1>CAIN-42 multi-region cluster: fault-injection proof</h1>
+<p>The live CAIN-42 PBFT cluster <code>cain-mr-01</code> has 4 replicas on 3 hosts in 3 Vultr regions: Atlanta, Los Angeles&nbsp;×2 and Miami, connected by a WireGuard mesh (n=4, f=1, quorum 3). During this run we stopped real replicas on their own hosts. Miami down: it kept committing. One Los Angeles replica down: it kept committing. The whole Los Angeles host down (2 of 4): it <b>refused to commit</b>. Atlanta down, including the primary: view change, and it kept committing. Then everything came back. This page loads <b>every quorum certificate</b> all four replicas produced, with the original Ed25519-signed votes, and your browser re-checks them. Nothing here asks you to trust the server. The <a href="/live-cluster.html">live cluster page</a> shows the same cluster running now.</p>
+<div class="card banner"><b>Scope.</b> One operator runs all three hosts, on one provider. Placement is stated by the operator: the signatures prove which <i>keys</i> signed, not where those keys live. Losing the Los Angeles host halts progress, and nothing unsafe gets committed. There is no hardware attestation and no third-party review yet. The source code is not published; the bundle commits to it by git hash. Host IP addresses are redacted.</div>
+
+<div class="card"><h2>Verify (about 5 seconds)</h2>
+<button id="go">Verify every certificate now</button> <span id="sum" class="big"></span>
+<div id="out"></div></div>
+
+<div class="card"><h2>Check the fault schedule against the signatures</h2><p class="mut">A stopped replica cannot sign. For each outage, this checks that none of the decisions taken during it carries a signature from the stopped replicas. It also checks that no request from the refused phase ever entered any decision chain, and that every decision was signed from at least 2 regions.</p><button id="mrgo">Check the fault schedule</button> <span id="mrsum" class="big"></span><div id="mrout"></div></div>
+<div class="card"><h2>What is checked</h2>
+<ol class="mut">
+<li>The membership configuration hash is recomputed from the 4 member ids and Ed25519 public keys. Every node and every certificate must carry it.</li>
+<li>For every sequence on every node, the COMMIT_QC and the PREPARE_QC. Each vote must be an Ed25519 signature by a distinct member over SHA-256 of the canonical signed message. It must have the right type (a COMMIT vote never counts as a PREPARE vote) and match this cluster, epoch, view, sequence and digest. Each certificate needs at least 3 distinct signers. The leader's proposal must be signed by the primary of that view, and its digest must bind the proposed operation.</li>
+<li>The certificate hash and signature-bundle hash are recomputed from the content.</li>
+<li>Evolution 3 fast path: a <code>FAST_COMMIT_QC</code> (a decision taken without the COMMIT round) is accepted only if the published membership declares the fast path and <b>all four</b> members signed it. Three of four is never enough for a fast commit.</li>
+<li>The decision chain is folded from genesis: <code>decision_hash(seq) = H(cluster, epoch, seq, digest, parent)</code>. It must be contiguous and identical on all four nodes, and the nodes must end with the same application-state hash.</li>
+<li>View-change quorum certificates, and one consensus-to-enforcement AuthorizationCertificate per node.</li>
+<li>Negative controls: a certificate is tampered with in seven ways, and every tampered copy must be rejected.</li>
+</ol>
+<p class="mut">The same checks, plus the fault schedule, without a browser (needs <code>pip install cryptography</code>, no CAIN code): <code>for f in verify_pbft_qc_bundle.py verify_multi_region_bundle.py; do curl -so $f <span class="here"></span>$f.txt; done; curl -so MULTI_REGION_BUNDLE.json <span class="here"></span>PBFT_QC_BUNDLE.json; python3 verify_multi_region_bundle.py MULTI_REGION_BUNDLE.json</code></p></div>
+
+<script src="pbft-proof.js"></script><script src="mr-proof.js"></script>
+</main></body></html>

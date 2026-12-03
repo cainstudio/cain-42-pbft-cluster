@@ -1,0 +1,27 @@
+{
+ "at": "2026-11-15T18:01:11Z",
+ "cluster_id": "cain-mr-03",
+ "counters": {
+  "allow": 259,
+  "anomalies": 0,
+  "cached_replies": 0,
+  "check_errors": 1,
+  "checkpoints": 1,
+  "checks": 261,
+  "dag_submits": 0,
+  "deny": 3,
+  "divergences": 0,
+  "errors": 0,
+  "fault_command_failures": 0,
+  "faults": 1,
+  "requests": 262,
+  "restarts": 1,
+  "view_changes_seen": 4
+ },
+ "elapsed_hours": 0.558,
+ "node_down_now": null,
+ "planned_hours": 48.0,
+ "soak": "soak-multiregion-48h-2026-11-15-mr03b",
+ "started_at": "2026-11-15T17:27:44Z",
+ "state": "RUNNING"
+}

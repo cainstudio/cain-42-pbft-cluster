@@ -1,0 +1,196 @@
+{
+ "root": "/root/cain-mr-snapshots-2026-11-15",
+ "note": "Identity keys and full DB contents are held privately; hashes published.",
+ "files": [
+  {
+   "path": "cain-mr2-node-1/SNAPSHOT.sha256",
+   "bytes": 933,
+   "sha256": "b9c8bb7291451516cf89879f465f9c9c7bf2d3c247ecd9ce880c4ee57a9daa4a"
+  },
+  {
+   "path": "cain-mr2-node-1/cain-mr2-node-1-inspect.json",
+   "bytes": 13695,
+   "sha256": "5d8382546da827199dbd5963d2cd1cf922b1332a2bef9f692cb75707f7569951"
+  },
+  {
+   "path": "cain-mr2-node-1/cain-mr2-node-1-log.txt",
+   "bytes": 386049,
+   "sha256": "718b904ec51796eb9624db4ab6d6e5b71b70903658d3aa9b3621930c83fa1429"
+  },
+  {
+   "path": "cain-mr2-node-1/cain-mr2-node-1-meta.json",
+   "bytes": 423601,
+   "sha256": "6485e015efe8ad6d296cb21647a5b3986a38fa0836fccac294998e0a3902573d"
+  },
+  {
+   "path": "cain-mr2-node-1/full-db-stat.txt",
+   "bytes": 301,
+   "sha256": "9720e7eb3b0575276851974bd37666e702beb6a84ee1936c964563e868fa51e2"
+  },
+  {
+   "path": "cain-mr2-node-1/identity/cluster_secret",
+   "bytes": 48,
+   "sha256": "d72d585abce1b4c2079070a17f47a8ad9760232dd584095cdd3a40bb0dcd0d9c"
+  },
+  {
+   "path": "cain-mr2-node-1/identity/identity/cluster_secret",
+   "bytes": 48,
+   "sha256": "d72d585abce1b4c2079070a17f47a8ad9760232dd584095cdd3a40bb0dcd0d9c"
+  },
+  {
+   "path": "cain-mr2-node-1/identity/identity/node_ed25519.pem",
+   "bytes": 119,
+   "sha256": "6cd519f2d03a3896b1ede8e9a9b1377744fc4110322971538592dd3da6f1136b"
+  },
+  {
+   "path": "cain-mr2-node-1/identity/node_ed25519.pem",
+   "bytes": 119,
+   "sha256": "6cd519f2d03a3896b1ede8e9a9b1377744fc4110322971538592dd3da6f1136b"
+  },
+  {
+   "path": "cain-mr2-node-1/identity.db",
+   "bytes": 131072,
+   "sha256": "edd796ed60f9a88e419431048b3d53a57d9b2be2c629bb1eb07af2bcfb98cdd1"
+  },
+  {
+   "path": "cain-mr2-node-1/pbft_byzantine_evidence.db",
+   "bytes": 8192,
+   "sha256": "3748114229a430e9500fd0c87ca65e51413789670554b92f85a98f3544d93484"
+  },
+  {
+   "path": "cain-mr2-node-2/SNAPSHOT.sha256",
+   "bytes": 729,
+   "sha256": "d52154525ec00706feda18a1f17181d5f94d189cd1116fcb3dd69ae75b3047e8"
+  },
+  {
+   "path": "cain-mr2-node-2/cain-mr2-node-2-inspect.json",
+   "bytes": 13765,
+   "sha256": "c0b0cf6b9f62aba29bd93f7e58875d6260a836e57c51d294c7fa0721d47d061a"
+  },
+  {
+   "path": "cain-mr2-node-2/cain-mr2-node-2-log.txt",
+   "bytes": 418068,
+   "sha256": "b8711ff4fa465d32d0644476ceca5e237f8ceba371ea2e4e29b4fc0f680d772b"
+  },
+  {
+   "path": "cain-mr2-node-2/cain-mr2-node-2-meta.json",
+   "bytes": 423599,
+   "sha256": "d1e75f3ddb39000de2a12fb71f6021310d97668953e443d7e6f3cfbcdc6663bc"
+  },
+  {
+   "path": "cain-mr2-node-2/full-db-stat.txt",
+   "bytes": 301,
+   "sha256": "bde4e7de0992f9c1099a9fc461527a89cfb1e044bd568c34beb0ecac2074210e"
+  },
+  {
+   "path": "cain-mr2-node-2/identity/cluster_secret",
+   "bytes": 48,
+   "sha256": "d72d585abce1b4c2079070a17f47a8ad9760232dd584095cdd3a40bb0dcd0d9c"
+  },
+  {
+   "path": "cain-mr2-node-2/identity/node_ed25519.pem",
+   "bytes": 119,
+   "sha256": "616acb77eb04878c36e1d18a3d669b94b1a9a0c29f190cc1381ffc18bdbb2a1c"
+  },
+  {
+   "path": "cain-mr2-node-2/identity.db",
+   "bytes": 131072,
+   "sha256": "edd796ed60f9a88e419431048b3d53a57d9b2be2c629bb1eb07af2bcfb98cdd1"
+  },
+  {
+   "path": "cain-mr2-node-2/pbft_byzantine_evidence.db",
+   "bytes": 8192,
+   "sha256": "3748114229a430e9500fd0c87ca65e51413789670554b92f85a98f3544d93484"
+  },
+  {
+   "path": "cain-mr2-node-3/SNAPSHOT.sha256",
+   "bytes": 729,
+   "sha256": "a323243d2fafa6ac23f5abd93dafd0425a952d818f49c6ca22b7f38541f40d27"
+  },
+  {
+   "path": "cain-mr2-node-3/cain-mr2-node-3-inspect.json",
+   "bytes": 13768,
+   "sha256": "4a97b5b511e73eb3179aa9254de03940c029d42c2201402d5442ec9eeb2a5297"
+  },
+  {
+   "path": "cain-mr2-node-3/cain-mr2-node-3-log.txt",
+   "bytes": 405658,
+   "sha256": "9a99f6511f9e69603cb44cb84e7196db9220f17c37e4c78111ce68f77076ee88"
+  },
+  {
+   "path": "cain-mr2-node-3/cain-mr2-node-3-meta.json",
+   "bytes": 423712,
+   "sha256": "77ee6dbb22778cdcc2aee64d0d7e8f3340bb38032dc3e7225da77114c0a2e505"
+  },
+  {
+   "path": "cain-mr2-node-3/full-db-stat.txt",
+   "bytes": 299,
+   "sha256": "101d9f325c37f2d681a985592663bba27f1573a31284418683b38bdc781b1e3d"
+  },
+  {
+   "path": "cain-mr2-node-3/identity/cluster_secret",
+   "bytes": 48,
+   "sha256": "d72d585abce1b4c2079070a17f47a8ad9760232dd584095cdd3a40bb0dcd0d9c"
+  },
+  {
+   "path": "cain-mr2-node-3/identity/node_ed25519.pem",
+   "bytes": 119,
+   "sha256": "147ec958f6b41229297eb517c3c5ff6f6365b994da78e67fa9403892b941c152"
+  },
+  {
+   "path": "cain-mr2-node-3/identity.db",
+   "bytes": 131072,
+   "sha256": "edd796ed60f9a88e419431048b3d53a57d9b2be2c629bb1eb07af2bcfb98cdd1"
+  },
+  {
+   "path": "cain-mr2-node-3/pbft_byzantine_evidence.db",
+   "bytes": 8192,
+   "sha256": "3748114229a430e9500fd0c87ca65e51413789670554b92f85a98f3544d93484"
+  },
+  {
+   "path": "cain-mr2-node-4/SNAPSHOT.sha256",
+   "bytes": 813,
+   "sha256": "f918842ecd4f2824604f8602050fc26ebe3f01cc2bdcddee0bba2d549085097e"
+  },
+  {
+   "path": "cain-mr2-node-4/cain-mr2-node-4-inspect.json",
+   "bytes": 13202,
+   "sha256": "42c374f5722f73290ac8e718c316f2832bd6bd749f8326b4526703a18198db1a"
+  },
+  {
+   "path": "cain-mr2-node-4/cain-mr2-node-4-log.txt",
+   "bytes": 411734,
+   "sha256": "39c0a85e7b02ccf4018ba8c083f15c69eb19c946fbf88eeca44ff5498508485e"
+  },
+  {
+   "path": "cain-mr2-node-4/cain-mr2-node-4-meta.json",
+   "bytes": 424028,
+   "sha256": "c0c601256a08ef1948aa60a179f8f847227f4d412d1b7f8b0fb00bf53e7dd650"
+  },
+  {
+   "path": "cain-mr2-node-4/full-db-stat.txt",
+   "bytes": 292,
+   "sha256": "0743d2f393a62a8f26a906b233caf3831d9abc957b260ee2f016d574b5ff4c52"
+  },
+  {
+   "path": "cain-mr2-node-4/identity/cluster_secret",
+   "bytes": 48,
+   "sha256": "d72d585abce1b4c2079070a17f47a8ad9760232dd584095cdd3a40bb0dcd0d9c"
+  },
+  {
+   "path": "cain-mr2-node-4/identity/node_ed25519.pem",
+   "bytes": 119,
+   "sha256": "7a3b532fdf2ef3c40a119e0bd517414416f7fe297ca8b2fbcbd32750c5c0ce40"
+  },
+  {
+   "path": "cain-mr2-node-4/identity.db",
+   "bytes": 131072,
+   "sha256": "edd796ed60f9a88e419431048b3d53a57d9b2be2c629bb1eb07af2bcfb98cdd1"
+  },
+  {
+   "path": "cain-mr2-node-4/pbft_byzantine_evidence.db",
+   "bytes": 8192,
+   "sha256": "3748114229a430e9500fd0c87ca65e51413789670554b92f85a98f3544d93484"
+  }
+ ]
+}

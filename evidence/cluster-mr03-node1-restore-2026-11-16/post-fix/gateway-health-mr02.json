@@ -1,0 +1,1 @@
+{"cluster_id":"cain-mr-02","verdict":"HALTED","reasons":["only 0/4 replicas reachable; quorum is 3"],"replicas_reachable":0,"quorum":3,"height":null,"measured_at":"2026-11-16T11:49:42Z"}

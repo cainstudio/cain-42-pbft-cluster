@@ -1,0 +1,162 @@
+{
+  "audited_at": "2026-09-21T18:11:55Z",
+  "audited_file": "cain_cluster_4node_bft_evidence.json",
+  "audited_file_sha256": "2322e4fa0d407be3fc508850bb49c90897f4a1694a7772cd12c45f4c08e15c35",
+  "checks": {
+    "cluster_id_matches_file": true,
+    "endpoints_reachable": "4/4",
+    "invariants_claimed": 8,
+    "invariants_with_attached_evidence": 0,
+    "nodes_exposing_pbft_status": [],
+    "observed_cluster_ids": [
+      "cluster-cain-001"
+    ],
+    "observed_quorum_meets_file_claim_of_3": false,
+    "observed_quorum_per_node": {
+      "node1": 2,
+      "node2": 3,
+      "node3": 2,
+      "node4": 2
+    }
+  },
+  "file_claims": {
+    "byzantine_f1_readiness": "PROVEN",
+    "cluster_id": "cluster-cain-001",
+    "f": 1,
+    "invariants_status": "ALL_VERIFIED",
+    "quorum_threshold": 3,
+    "status": "OPERATIONAL_AND_VERIFIED"
+  },
+  "invariant_claims": [
+    {
+      "claimed_result": "PASS",
+      "evidence_attached_in_file": false,
+      "id": "BFT-01",
+      "name": "BYZANTINE_FAULT_TOLERANCE_PROVEN"
+    },
+    {
+      "claimed_result": "PASS",
+      "evidence_attached_in_file": false,
+      "id": "BFT-02",
+      "name": "AUTHENTICATED_GOSSIP_ENVELOPE"
+    },
+    {
+      "claimed_result": "PASS",
+      "evidence_attached_in_file": false,
+      "id": "BFT-03",
+      "name": "VECTOR_CLOCK_CONVERGENCE"
+    },
+    {
+      "claimed_result": "PASS",
+      "evidence_attached_in_file": false,
+      "id": "BFT-04",
+      "name": "DETERMINISTIC_NEGATIVE_DOMINANCE"
+    },
+    {
+      "claimed_result": "PASS",
+      "evidence_attached_in_file": false,
+      "id": "BFT-05",
+      "name": "SUB_QUORUM_FAIL_CLOSED"
+    },
+    {
+      "claimed_result": "PASS",
+      "evidence_attached_in_file": false,
+      "id": "BFT-06",
+      "name": "PROBATION_RECOVERY_LIFECYCLE"
+    },
+    {
+      "claimed_result": "PASS",
+      "evidence_attached_in_file": false,
+      "id": "BFT-07",
+      "name": "EPHEMERAL_ACTION_TOKEN_JIT"
+    },
+    {
+      "claimed_result": "PASS",
+      "evidence_attached_in_file": false,
+      "id": "BFT-08",
+      "name": "ZERO_SECRET_LEAKAGE_OBSERVABILITY"
+    }
+  ],
+  "limits": [
+    "a read-only GET audit cannot prove a claim true; it can show a claim is contradicted or unsupported",
+    "the nodes' own status fields are self-reported",
+    "endpoints may change after audited_at; repeat the same GETs to re-check"
+  ],
+  "probes": [
+    {
+      "claimed_state": "healthy",
+      "cluster_status_http": 200,
+      "endpoint": "http://149.28.193.50:19023",
+      "health_http": 200,
+      "node_id": "node1",
+      "observed": {
+        "can_tolerate_byzantine": true,
+        "cluster_id": "cluster-cain-001",
+        "healthy_nodes": 4,
+        "is_quorum": true,
+        "node_count": 4,
+        "node_id": "node1",
+        "quorum": 2
+      },
+      "pbft_status_http": 404
+    },
+    {
+      "claimed_state": "healthy",
+      "cluster_status_http": 200,
+      "endpoint": "http://45.76.60.231:8420",
+      "health_http": 200,
+      "node_id": "node2",
+      "observed": {
+        "can_tolerate_byzantine": true,
+        "cluster_id": "cluster-cain-001",
+        "healthy_nodes": 4,
+        "is_quorum": true,
+        "node_count": 4,
+        "node_id": "node2",
+        "quorum": 3
+      },
+      "pbft_status_http": 404
+    },
+    {
+      "claimed_state": "healthy",
+      "cluster_status_http": 200,
+      "endpoint": "http://45.76.169.191:8420",
+      "health_http": 200,
+      "node_id": "node3",
+      "observed": {
+        "can_tolerate_byzantine": true,
+        "cluster_id": "cluster-cain-001",
+        "healthy_nodes": 4,
+        "is_quorum": true,
+        "node_count": 4,
+        "node_id": "node3",
+        "quorum": 2
+      },
+      "pbft_status_http": 404
+    },
+    {
+      "claimed_state": "healthy",
+      "cluster_status_http": 200,
+      "endpoint": "http://207.246.66.130:8420",
+      "health_http": 200,
+      "node_id": "node4",
+      "observed": {
+        "can_tolerate_byzantine": true,
+        "cluster_id": "cluster-cain-001",
+        "healthy_nodes": 4,
+        "is_quorum": true,
+        "node_count": 4,
+        "node_id": "node4",
+        "quorum": 2
+      },
+      "pbft_status_http": 404
+    }
+  ],
+  "problems": [
+    "reachable nodes report a quorum below the 3 the file claims (2 of 4 is not Byzantine tolerant)",
+    "not every listed node exposes a PBFT engine endpoint",
+    "none of the claimed invariants carries any attached evidence"
+  ],
+  "schema": "cain42.legacy_cluster_claim_audit.v1",
+  "verdict": "CLAIMS_NOT_SUPPORTED_BY_LIVE_OBSERVATION"
+}

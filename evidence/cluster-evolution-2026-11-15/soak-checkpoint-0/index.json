@@ -1,0 +1,13 @@
+{
+ "checkpoints": [
+  "checkpoint-0000.json"
+ ],
+ "cluster_id": "cain-mr-03",
+ "evidence_root_public_key_b64": "t1I4vBpOasgbBSWYTN2g7xL1En7qZ6lhgbt6n2OpeG8=",
+ "fast_path": false,
+ "final": false,
+ "latest_checkpoint_hash": "93fbcdcbdb366047814748205148dc3175d08dc8fe0c2accfa74b5605071ef51",
+ "planned_hours": 48.0,
+ "soak": "soak-multiregion-48h-2026-11-15-mr03b",
+ "started_at": "2026-11-15T17:27:44Z"
+}

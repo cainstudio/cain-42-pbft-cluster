@@ -1,0 +1,9 @@
+cain-mr3-node-1	Exited (3) 30 minutes ago	cain-cluster-node:mr-214970f
+cain-mr2-node-1	Up 4 minutes (unhealthy)	cain-cluster-node:mr-214970f
+cain-mr2-node-1-was-mr-f94c278-20261111T153537Z	Exited (137) 4 days ago	cain-cluster-node:mr-f94c278
+cain-mr2-node-1-was-mr-b2005ba-20261111T135055Z	Exited (137) 4 days ago	cain-cluster-node:mr-b2005ba
+cain-mr-node-1	Up 7 days (healthy)	cain-cluster-node:mr-b2005ba
+cain-mr2-node-1-was-mr-214970f-20261111T134030Z	Exited (0) 4 days ago	cain-cluster-node:mr-214970f
+cain-mr-node-1-was-mr-1de92c8-20261028T121438Z	Exited (0) 2 weeks ago	cain-cluster-node:mr-1de92c8
+cain-mr2-node-1-was-mr-f94c278-20261024T135831Z	Exited (137) 3 weeks ago	cain-cluster-node:mr-f94c278
+cain-mr-node-1-was-mr-6047ff1-20261014T161739Z	Exited (0) 4 weeks ago	cain-cluster-node:mr-6047ff1

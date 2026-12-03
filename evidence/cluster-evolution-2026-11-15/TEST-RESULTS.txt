@@ -1,0 +1,16 @@
+============================= test session starts ==============================
+platform linux -- Python 3.14.4, pytest-9.0.2, pluggy-1.6.0
+rootdir: /root/cain-studio-platform
+configfile: pytest.ini
+plugins: anyio-4.15.1, hypothesis-6.169.0, timeout-2.4.0, xdist-3.8.0, typeguard-4.4.4, asyncio-1.3.0
+asyncio: mode=Mode.STRICT, debug=False, asyncio_default_fixture_loop_scope=None, asyncio_default_test_loop_scope=function
+collected 63 items
+
+tests/test_pbft_leader_equivocation.py ...                               [  4%]
+tests/test_cain42_pbft_evolution2.py ................................... [ 60%]
+...                                                                      [ 65%]
+tests/test_cain42_pbft_hybrid_qc.py ..................                   [ 93%]
+tests/test_pbft_decision_chain_incremental.py ....                       [100%]
+
+============================= 63 passed in 21.90s ==============================
+
